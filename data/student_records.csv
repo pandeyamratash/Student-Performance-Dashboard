@@ -1,0 +1,801 @@
+Student_ID,Roll_No,Admission_No,First_Name,Last_Name,Gender,DOB,Class,Section,Father_Name,Mother_Name,Guardian_Phone,Email,Address,Attendance_Percentage,Maths,Physics,Chemistry,Biology,English,Computer,History,Geography,Total_Marks,Teacher_Remarks
+1,101,ADM0001,Sneha,Verma,Female,2009-07-19,11,B,Mr Verma,Mrs Verma,9047322710,sneha0@school.edu,Lucknow,82,41,66,57,34,20,71,41,55,385,Needs Improvement
+2,102,ADM0002,Ananya,Sharma,Female,2008-02-22,12,A,Mr Sharma,Mrs Sharma,9614044056,ananya1@school.edu,Lucknow,78,25,70,71,46,40,16,68,40,376,Needs Improvement
+3,103,ADM0003,Neha,Joshi,Female,2008-03-18,11,A,Mr Joshi,Mrs Joshi,9470602665,neha2@school.edu,Bhopal,74,63,46,15,41,29,44,56,50,344,Needs Improvement
+4,104,ADM0004,Arjun,Pandey,Male,2008-04-25,12,B,Mr Pandey,Mrs Pandey,9478882460,arjun3@school.edu,Noida,80,63,61,20,50,49,72,68,43,426,Needs Improvement
+5,105,ADM0005,Priya,Sharma,Female,2009-01-11,10,D,Mr Sharma,Mrs Sharma,9679364405,priya4@school.edu,Noida,72,42,72,69,43,73,49,24,15,387,Needs Improvement
+6,106,ADM0006,Sneha,Yadav,Female,2009-06-26,11,D,Mr Yadav,Mrs Yadav,9900274077,sneha5@school.edu,Lucknow,74,52,27,45,42,58,63,45,18,350,Needs Improvement
+7,107,ADM0007,Rahul,Pandey,Male,2008-12-08,9,A,Mr Pandey,Mrs Pandey,9317440211,rahul6@school.edu,Indore,70,74,67,59,67,19,73,16,18,393,Needs Improvement
+8,108,ADM0008,Pooja,Patel,Female,2008-07-27,9,A,Mr Patel,Mrs Patel,9224442350,pooja7@school.edu,Indore,65,54,57,57,30,65,65,74,47,449,Needs Improvement
+9,109,ADM0009,Sahil,Yadav,Male,2009-03-27,10,C,Mr Yadav,Mrs Yadav,9327827753,sahil8@school.edu,Noida,67,70,58,26,52,50,65,42,74,437,Needs Improvement
+10,110,ADM0010,Vikas,Pandey,Male,2009-05-23,12,B,Mr Pandey,Mrs Pandey,9887509079,vikas9@school.edu,Indore,81,32,63,54,23,25,64,51,44,356,Needs Improvement
+11,111,ADM0011,Rahul,Pandey,Male,2009-07-30,10,B,Mr Pandey,Mrs Pandey,9884782918,rahul10@school.edu,Kanpur,68,34,43,67,75,43,65,71,25,423,Needs Improvement
+12,112,ADM0012,Sneha,Joshi,Female,2009-07-21,10,C,Mr Joshi,Mrs Joshi,9568887646,sneha11@school.edu,Agra,67,63,34,42,66,45,49,31,74,404,Needs Improvement
+13,113,ADM0013,Isha,Pandey,Female,2008-10-27,10,B,Mr Pandey,Mrs Pandey,9370167464,isha12@school.edu,Noida,67,15,68,75,43,56,59,42,47,405,Needs Improvement
+14,114,ADM0014,Nikhil,Singh,Male,2009-12-10,10,D,Mr Singh,Mrs Singh,9129476574,nikhil13@school.edu,Noida,79,46,54,56,45,54,59,52,25,391,Needs Improvement
+15,115,ADM0015,Neha,Patel,Female,2008-11-24,11,A,Mr Patel,Mrs Patel,9809721928,neha14@school.edu,Kanpur,70,45,33,67,60,71,25,75,29,405,Needs Improvement
+16,116,ADM0016,Aryan,Joshi,Male,2008-04-23,9,A,Mr Joshi,Mrs Joshi,9315585823,aryan15@school.edu,Indore,65,44,17,40,46,44,46,72,48,357,Needs Improvement
+17,117,ADM0017,Aryan,Das,Male,2008-08-11,12,B,Mr Das,Mrs Das,9913582658,aryan16@school.edu,Indore,58,54,55,55,55,15,64,63,64,425,Needs Improvement
+18,118,ADM0018,Vikas,Joshi,Male,2008-05-19,11,B,Mr Joshi,Mrs Joshi,9577338726,vikas17@school.edu,Lucknow,58,74,18,73,71,72,62,73,43,486,Needs Improvement
+19,119,ADM0019,Sneha,Das,Female,2009-12-24,10,A,Mr Das,Mrs Das,9562407690,sneha18@school.edu,Kanpur,71,66,19,69,68,48,42,74,51,437,Needs Improvement
+20,120,ADM0020,Nikhil,Yadav,Male,2008-04-21,10,C,Mr Yadav,Mrs Yadav,9335393550,nikhil19@school.edu,Bhopal,69,30,40,56,44,72,74,23,59,398,Needs Improvement
+21,121,ADM0021,Aryan,Sharma,Male,2009-07-30,12,A,Mr Sharma,Mrs Sharma,9207499647,aryan20@school.edu,Bhopal,59,62,57,30,50,21,75,61,29,385,Needs Improvement
+22,122,ADM0022,Sneha,Gupta,Female,2009-02-01,11,B,Mr Gupta,Mrs Gupta,9896772131,sneha21@school.edu,Agra,59,74,31,42,18,51,29,65,61,371,Needs Improvement
+23,123,ADM0023,Aman,Yadav,Male,2009-12-10,11,A,Mr Yadav,Mrs Yadav,9585864054,aman22@school.edu,Noida,67,69,26,57,47,47,31,60,66,403,Needs Improvement
+24,124,ADM0024,Isha,Patel,Female,2008-02-12,9,C,Mr Patel,Mrs Patel,9410971584,isha23@school.edu,Indore,74,22,55,51,65,55,40,46,72,406,Needs Improvement
+25,125,ADM0025,Sahil,Yadav,Male,2009-08-18,12,B,Mr Yadav,Mrs Yadav,9174874086,sahil24@school.edu,Agra,58,19,53,59,43,54,59,71,75,433,Needs Improvement
+26,126,ADM0026,Sahil,Das,Male,2008-10-12,9,A,Mr Das,Mrs Das,9854475581,sahil25@school.edu,Noida,79,24,55,75,61,69,75,70,43,472,Needs Improvement
+27,127,ADM0027,Aman,Pandey,Male,2009-02-11,12,B,Mr Pandey,Mrs Pandey,9345876055,aman26@school.edu,Bhopal,56,73,69,25,70,52,34,15,45,383,Needs Improvement
+28,128,ADM0028,Rohan,Patel,Male,2008-05-24,10,D,Mr Patel,Mrs Patel,9578234262,rohan27@school.edu,Lucknow,63,41,45,17,75,71,67,19,41,376,Needs Improvement
+29,129,ADM0029,Ananya,Kumar,Female,2008-03-17,11,B,Mr Kumar,Mrs Kumar,9180303934,ananya28@school.edu,Lucknow,70,51,23,42,58,52,59,22,54,361,Needs Improvement
+30,130,ADM0030,Kiran,Joshi,Female,2008-08-11,11,A,Mr Joshi,Mrs Joshi,9466429385,kiran29@school.edu,Bhopal,80,70,27,42,64,66,61,53,23,406,Needs Improvement
+31,131,ADM0031,Neha,Pandey,Female,2009-07-22,11,B,Mr Pandey,Mrs Pandey,9286315510,neha30@school.edu,Lucknow,72,62,64,20,26,70,51,57,63,413,Needs Improvement
+32,132,ADM0032,Pooja,Yadav,Female,2008-04-20,12,A,Mr Yadav,Mrs Yadav,9161430676,pooja31@school.edu,Kanpur,80,61,42,40,32,61,50,74,44,404,Needs Improvement
+33,133,ADM0033,Neha,Yadav,Female,2008-07-23,10,A,Mr Yadav,Mrs Yadav,9812426747,neha32@school.edu,Delhi,80,51,46,56,25,68,62,20,45,373,Needs Improvement
+34,134,ADM0034,Vikas,Joshi,Male,2009-01-27,9,C,Mr Joshi,Mrs Joshi,9357054449,vikas33@school.edu,Jaipur,61,68,52,50,44,24,74,63,75,450,Needs Improvement
+35,135,ADM0035,Arjun,Patel,Male,2009-11-27,10,B,Mr Patel,Mrs Patel,9905859083,arjun34@school.edu,Bhopal,57,15,25,52,44,70,33,73,57,369,Needs Improvement
+36,136,ADM0036,Aryan,Gupta,Male,2009-07-04,9,D,Mr Gupta,Mrs Gupta,9996359733,aryan35@school.edu,Jaipur,77,15,68,63,48,20,53,24,41,332,Needs Improvement
+37,137,ADM0037,Aman,Kumar,Male,2009-02-23,9,B,Mr Kumar,Mrs Kumar,9313887824,aman36@school.edu,Jaipur,64,59,73,67,60,22,66,40,33,420,Needs Improvement
+38,138,ADM0038,Pooja,Pandey,Female,2009-05-21,10,B,Mr Pandey,Mrs Pandey,9799549459,pooja37@school.edu,Kanpur,67,40,68,66,48,53,59,19,73,426,Needs Improvement
+39,139,ADM0039,Meera,Verma,Female,2008-04-25,10,A,Mr Verma,Mrs Verma,9721215311,meera38@school.edu,Delhi,70,58,62,15,47,70,23,55,48,378,Needs Improvement
+40,140,ADM0040,Rahul,Patel,Male,2008-06-02,10,C,Mr Patel,Mrs Patel,9570025703,rahul39@school.edu,Kanpur,78,62,31,41,74,68,52,75,28,431,Needs Improvement
+41,141,ADM0041,Sneha,Kumar,Female,2008-07-29,10,C,Mr Kumar,Mrs Kumar,9651043768,sneha40@school.edu,Indore,70,48,51,58,45,45,29,47,73,396,Needs Improvement
+42,142,ADM0042,Isha,Yadav,Female,2008-08-24,12,D,Mr Yadav,Mrs Yadav,9932550891,isha41@school.edu,Agra,56,43,71,55,22,40,61,56,57,405,Needs Improvement
+43,143,ADM0043,Arjun,Verma,Male,2008-09-29,10,D,Mr Verma,Mrs Verma,9004243363,arjun42@school.edu,Agra,64,52,41,67,63,41,25,56,56,401,Needs Improvement
+44,144,ADM0044,Meera,Kumar,Female,2008-07-31,10,B,Mr Kumar,Mrs Kumar,9293208003,meera43@school.edu,Kanpur,71,57,59,22,41,63,50,69,43,404,Needs Improvement
+45,145,ADM0045,Kiran,Singh,Female,2008-03-22,9,A,Mr Singh,Mrs Singh,9192990793,kiran44@school.edu,Delhi,61,59,71,71,70,33,72,56,15,447,Needs Improvement
+46,146,ADM0046,Aman,Das,Male,2009-12-18,10,D,Mr Das,Mrs Das,9344301336,aman45@school.edu,Agra,61,42,73,26,73,74,33,43,22,386,Needs Improvement
+47,147,ADM0047,Nikhil,Gupta,Male,2009-07-24,11,C,Mr Gupta,Mrs Gupta,9798037834,nikhil46@school.edu,Bhopal,75,34,51,71,45,46,47,74,47,415,Needs Improvement
+48,148,ADM0048,Vikas,Das,Male,2009-07-15,11,B,Mr Das,Mrs Das,9030367857,vikas47@school.edu,Bhopal,75,25,48,69,64,69,52,52,41,420,Needs Improvement
+49,149,ADM0049,Neha,Yadav,Female,2009-01-25,9,A,Mr Yadav,Mrs Yadav,9227773140,neha48@school.edu,Agra,74,34,65,65,46,44,55,48,57,414,Needs Improvement
+50,150,ADM0050,Rohan,Sharma,Male,2008-04-28,10,C,Mr Sharma,Mrs Sharma,9891284186,rohan49@school.edu,Kanpur,55,40,51,69,58,57,25,54,49,403,Needs Improvement
+51,151,ADM0051,Aman,Gupta,Male,2008-09-28,12,A,Mr Gupta,Mrs Gupta,9402256884,aman50@school.edu,Bhopal,77,60,42,52,41,55,54,25,62,391,Needs Improvement
+52,152,ADM0052,Kiran,Patel,Female,2009-01-01,12,C,Mr Patel,Mrs Patel,9397342240,kiran51@school.edu,Agra,81,42,42,52,28,41,67,69,49,390,Needs Improvement
+53,153,ADM0053,Arjun,Das,Male,2008-10-30,11,C,Mr Das,Mrs Das,9049661206,arjun52@school.edu,Agra,55,34,60,58,19,62,68,61,66,428,Needs Improvement
+54,154,ADM0054,Arjun,Joshi,Male,2008-01-04,12,C,Mr Joshi,Mrs Joshi,9921629556,arjun53@school.edu,Indore,60,74,58,47,59,43,22,70,46,419,Needs Improvement
+55,155,ADM0055,Ananya,Sharma,Female,2009-11-10,12,C,Mr Sharma,Mrs Sharma,9039058057,ananya54@school.edu,Agra,76,17,51,49,70,66,25,56,45,379,Needs Improvement
+56,156,ADM0056,Neha,Yadav,Female,2009-01-24,10,B,Mr Yadav,Mrs Yadav,9081461659,neha55@school.edu,Lucknow,66,58,69,28,74,20,53,59,75,436,Needs Improvement
+57,157,ADM0057,Meera,Verma,Female,2009-05-07,12,C,Mr Verma,Mrs Verma,9796107392,meera56@school.edu,Bhopal,66,72,17,75,65,40,58,16,51,394,Needs Improvement
+58,158,ADM0058,Arjun,Yadav,Male,2008-12-04,10,C,Mr Yadav,Mrs Yadav,9707018883,arjun57@school.edu,Delhi,75,58,54,42,50,72,28,15,52,371,Needs Improvement
+59,159,ADM0059,Ananya,Patel,Female,2009-01-06,11,C,Mr Patel,Mrs Patel,9175074449,ananya58@school.edu,Agra,68,41,68,18,45,66,53,53,74,418,Needs Improvement
+60,160,ADM0060,Rohan,Kumar,Male,2008-05-25,10,B,Mr Kumar,Mrs Kumar,9191833534,rohan59@school.edu,Agra,77,48,52,75,30,52,71,15,64,407,Needs Improvement
+61,161,ADM0061,Rahul,Das,Male,2008-10-23,12,D,Mr Das,Mrs Das,9633430564,rahul60@school.edu,Bhopal,79,55,46,20,42,41,73,20,75,372,Needs Improvement
+62,162,ADM0062,Neha,Yadav,Female,2009-05-21,12,C,Mr Yadav,Mrs Yadav,9719446674,neha61@school.edu,Bhopal,65,72,61,66,48,58,23,75,55,458,Needs Improvement
+63,163,ADM0063,Rohan,Sharma,Male,2008-11-30,12,C,Mr Sharma,Mrs Sharma,9987491539,rohan62@school.edu,Agra,66,52,56,42,72,70,47,56,31,426,Needs Improvement
+64,164,ADM0064,Sahil,Pandey,Male,2009-02-02,9,B,Mr Pandey,Mrs Pandey,9996975772,sahil63@school.edu,Delhi,61,59,16,53,43,69,49,21,33,343,Needs Improvement
+65,165,ADM0065,Meera,Patel,Female,2008-04-20,12,C,Mr Patel,Mrs Patel,9815450397,meera64@school.edu,Noida,80,18,61,25,49,25,51,74,61,364,Needs Improvement
+66,166,ADM0066,Neha,Sharma,Female,2008-05-20,9,D,Mr Sharma,Mrs Sharma,9489278143,neha65@school.edu,Kanpur,65,58,22,47,53,70,50,64,44,408,Needs Improvement
+67,167,ADM0067,Isha,Kumar,Female,2009-06-02,10,A,Mr Kumar,Mrs Kumar,9605109481,isha66@school.edu,Indore,78,56,63,22,15,29,74,50,56,365,Needs Improvement
+68,168,ADM0068,Isha,Kumar,Female,2009-04-01,12,C,Mr Kumar,Mrs Kumar,9190304854,isha67@school.edu,Kanpur,78,19,50,71,46,70,69,64,74,463,Needs Improvement
+69,169,ADM0069,Aryan,Verma,Male,2008-04-26,10,C,Mr Verma,Mrs Verma,9162222213,aryan68@school.edu,Kanpur,76,20,26,71,49,45,66,27,75,379,Needs Improvement
+70,170,ADM0070,Priya,Kumar,Female,2008-01-03,11,D,Mr Kumar,Mrs Kumar,9100417713,priya69@school.edu,Lucknow,59,56,24,60,64,74,43,33,60,414,Needs Improvement
+71,171,ADM0071,Aryan,Verma,Male,2009-03-25,9,A,Mr Verma,Mrs Verma,9221369702,aryan70@school.edu,Noida,76,69,72,66,50,55,42,22,59,435,Needs Improvement
+72,172,ADM0072,Arjun,Pandey,Male,2008-02-18,9,A,Mr Pandey,Mrs Pandey,9799762814,arjun71@school.edu,Kanpur,77,32,68,43,72,40,31,75,71,432,Needs Improvement
+73,173,ADM0073,Pooja,Kumar,Female,2008-07-16,9,B,Mr Kumar,Mrs Kumar,9973144158,pooja72@school.edu,Lucknow,78,54,15,61,29,72,32,45,68,376,Needs Improvement
+74,174,ADM0074,Rahul,Sharma,Male,2008-12-08,9,C,Mr Sharma,Mrs Sharma,9439675696,rahul73@school.edu,Agra,58,47,28,67,67,40,22,26,49,346,Needs Improvement
+75,175,ADM0075,Meera,Yadav,Female,2008-03-31,10,B,Mr Yadav,Mrs Yadav,9192629270,meera74@school.edu,Agra,70,17,43,59,40,25,26,73,57,340,Needs Improvement
+76,176,ADM0076,Aryan,Kumar,Male,2008-05-05,10,C,Mr Kumar,Mrs Kumar,9426971061,aryan75@school.edu,Delhi,58,28,64,45,65,74,40,63,59,438,Needs Improvement
+77,177,ADM0077,Isha,Joshi,Female,2009-10-11,10,C,Mr Joshi,Mrs Joshi,9917775441,isha76@school.edu,Agra,64,27,60,28,48,53,65,32,54,367,Needs Improvement
+78,178,ADM0078,Sahil,Kumar,Male,2009-10-18,9,B,Mr Kumar,Mrs Kumar,9630652880,sahil77@school.edu,Noida,57,59,16,66,60,75,74,28,42,420,Needs Improvement
+79,179,ADM0079,Aman,Kumar,Male,2009-10-12,9,D,Mr Kumar,Mrs Kumar,9545162563,aman78@school.edu,Indore,57,30,52,24,50,57,62,74,58,407,Needs Improvement
+80,180,ADM0080,Rohan,Singh,Male,2008-07-03,12,C,Mr Singh,Mrs Singh,9482166482,rohan79@school.edu,Indore,59,72,21,69,73,43,73,18,58,427,Needs Improvement
+81,181,ADM0081,Isha,Patel,Female,2008-05-08,10,C,Mr Patel,Mrs Patel,9769811940,isha80@school.edu,Kanpur,55,24,17,66,51,75,68,30,75,406,Needs Improvement
+82,182,ADM0082,Aryan,Singh,Male,2009-08-08,10,B,Mr Singh,Mrs Singh,9261393179,aryan81@school.edu,Jaipur,73,23,30,74,57,52,33,43,69,381,Needs Improvement
+83,183,ADM0083,Neha,Kumar,Female,2009-02-14,9,A,Mr Kumar,Mrs Kumar,9079484154,neha82@school.edu,Noida,76,58,49,25,70,34,70,66,26,398,Needs Improvement
+84,184,ADM0084,Aman,Yadav,Male,2009-05-12,11,C,Mr Yadav,Mrs Yadav,9666779663,aman83@school.edu,Lucknow,55,68,58,68,61,29,61,55,67,467,Needs Improvement
+85,185,ADM0085,Sahil,Pandey,Male,2008-01-24,11,C,Mr Pandey,Mrs Pandey,9471505154,sahil84@school.edu,Indore,81,59,45,69,74,40,24,44,64,419,Needs Improvement
+86,186,ADM0086,Kiran,Joshi,Female,2009-12-07,11,A,Mr Joshi,Mrs Joshi,9940880647,kiran85@school.edu,Delhi,67,62,44,16,40,65,41,50,66,384,Needs Improvement
+87,187,ADM0087,Aryan,Singh,Male,2009-12-24,10,D,Mr Singh,Mrs Singh,9364986096,aryan86@school.edu,Jaipur,61,27,68,58,18,18,45,59,74,367,Needs Improvement
+88,188,ADM0088,Neha,Kumar,Female,2009-12-23,12,D,Mr Kumar,Mrs Kumar,9777718653,neha87@school.edu,Agra,63,49,18,60,63,48,30,20,70,358,Needs Improvement
+89,189,ADM0089,Neha,Verma,Female,2009-12-30,12,B,Mr Verma,Mrs Verma,9252535801,neha88@school.edu,Jaipur,63,59,72,45,63,45,22,53,56,415,Needs Improvement
+90,190,ADM0090,Aryan,Sharma,Male,2009-01-05,10,A,Mr Sharma,Mrs Sharma,9060796423,aryan89@school.edu,Kanpur,80,53,32,48,23,65,46,74,33,374,Needs Improvement
+91,191,ADM0091,Priya,Pandey,Female,2008-12-05,11,B,Mr Pandey,Mrs Pandey,9557348666,priya90@school.edu,Agra,74,43,57,22,57,40,26,30,63,338,Needs Improvement
+92,192,ADM0092,Sahil,Yadav,Male,2008-07-05,12,C,Mr Yadav,Mrs Yadav,9893429951,sahil91@school.edu,Agra,72,55,64,25,43,41,57,17,61,363,Needs Improvement
+93,193,ADM0093,Meera,Das,Female,2008-05-11,11,B,Mr Das,Mrs Das,9854516775,meera92@school.edu,Delhi,81,65,18,54,66,46,45,43,47,384,Needs Improvement
+94,194,ADM0094,Rohan,Kumar,Male,2008-10-22,11,D,Mr Kumar,Mrs Kumar,9421404083,rohan93@school.edu,Delhi,77,65,67,52,27,74,40,41,44,410,Needs Improvement
+95,195,ADM0095,Sneha,Singh,Female,2009-07-19,10,C,Mr Singh,Mrs Singh,9398258200,sneha94@school.edu,Delhi,68,59,55,61,66,19,34,68,31,393,Needs Improvement
+96,196,ADM0096,Vikas,Joshi,Male,2008-03-05,10,D,Mr Joshi,Mrs Joshi,9407345606,vikas95@school.edu,Agra,72,72,26,43,33,45,25,69,65,378,Needs Improvement
+97,197,ADM0097,Nikhil,Sharma,Male,2008-09-11,11,C,Mr Sharma,Mrs Sharma,9294140541,nikhil96@school.edu,Lucknow,69,69,46,30,68,43,72,44,62,434,Needs Improvement
+98,198,ADM0098,Meera,Verma,Female,2009-05-08,11,B,Mr Verma,Mrs Verma,9063618868,meera97@school.edu,Noida,63,62,30,43,70,57,73,63,33,431,Needs Improvement
+99,199,ADM0099,Sahil,Sharma,Male,2009-03-20,12,B,Mr Sharma,Mrs Sharma,9806360776,sahil98@school.edu,Kanpur,74,58,58,21,43,16,61,75,27,359,Needs Improvement
+100,200,ADM0100,Kiran,Joshi,Female,2009-06-22,12,D,Mr Joshi,Mrs Joshi,9171855749,kiran99@school.edu,Delhi,67,72,58,19,58,71,49,15,28,370,Needs Improvement
+101,201,ADM0101,Ananya,Kumar,Female,2009-03-11,9,B,Mr Kumar,Mrs Kumar,9844595282,ananya100@school.edu,Bhopal,82,72,54,21,42,19,70,75,71,424,Needs Improvement
+102,202,ADM0102,Aryan,Yadav,Male,2009-01-14,11,D,Mr Yadav,Mrs Yadav,9847853870,aryan101@school.edu,Kanpur,61,20,28,59,56,48,41,56,64,372,Needs Improvement
+103,203,ADM0103,Sneha,Das,Female,2009-10-12,11,C,Mr Das,Mrs Das,9931813675,sneha102@school.edu,Agra,79,42,33,48,62,56,51,66,56,414,Needs Improvement
+104,204,ADM0104,Kiran,Gupta,Female,2008-05-19,11,A,Mr Gupta,Mrs Gupta,9573509841,kiran103@school.edu,Lucknow,75,75,50,19,71,74,64,73,75,501,Needs Improvement
+105,205,ADM0105,Vikas,Patel,Male,2008-09-14,10,C,Mr Patel,Mrs Patel,9559656690,vikas104@school.edu,Kanpur,69,47,56,34,64,58,42,64,49,414,Needs Improvement
+106,206,ADM0106,Sahil,Sharma,Male,2009-09-29,12,A,Mr Sharma,Mrs Sharma,9070150085,sahil105@school.edu,Agra,62,53,49,20,45,60,20,18,73,338,Needs Improvement
+107,207,ADM0107,Vikas,Patel,Male,2008-08-12,12,C,Mr Patel,Mrs Patel,9915550952,vikas106@school.edu,Kanpur,57,71,68,27,67,66,55,48,74,476,Needs Improvement
+108,208,ADM0108,Aryan,Gupta,Male,2008-05-07,9,D,Mr Gupta,Mrs Gupta,9099062123,aryan107@school.edu,Indore,58,50,67,26,30,47,54,63,33,370,Needs Improvement
+109,209,ADM0109,Aman,Verma,Male,2009-04-20,11,B,Mr Verma,Mrs Verma,9427027009,aman108@school.edu,Noida,79,40,29,51,44,58,52,48,69,391,Needs Improvement
+110,210,ADM0110,Sneha,Sharma,Female,2008-03-24,11,A,Mr Sharma,Mrs Sharma,9245753491,sneha109@school.edu,Noida,71,17,53,47,33,15,55,65,57,342,Needs Improvement
+111,211,ADM0111,Ananya,Yadav,Female,2009-04-02,10,A,Mr Yadav,Mrs Yadav,9423872346,ananya110@school.edu,Kanpur,64,28,51,70,75,59,67,58,24,432,Needs Improvement
+112,212,ADM0112,Ananya,Singh,Female,2009-01-07,10,C,Mr Singh,Mrs Singh,9634455305,ananya111@school.edu,Bhopal,58,30,58,68,57,71,49,75,48,456,Needs Improvement
+113,213,ADM0113,Priya,Kumar,Female,2008-02-29,12,C,Mr Kumar,Mrs Kumar,9268470305,priya112@school.edu,Lucknow,64,75,52,70,33,22,32,65,43,392,Needs Improvement
+114,214,ADM0114,Meera,Sharma,Female,2008-12-24,9,D,Mr Sharma,Mrs Sharma,9253188695,meera113@school.edu,Noida,76,43,29,44,57,49,41,18,66,347,Needs Improvement
+115,215,ADM0115,Arjun,Pandey,Male,2008-12-14,12,B,Mr Pandey,Mrs Pandey,9491883943,arjun114@school.edu,Lucknow,64,50,58,27,22,59,70,61,70,417,Needs Improvement
+116,216,ADM0116,Meera,Kumar,Female,2009-01-27,12,D,Mr Kumar,Mrs Kumar,9193603658,meera115@school.edu,Indore,69,55,57,63,51,19,43,23,56,367,Needs Improvement
+117,217,ADM0117,Arjun,Patel,Male,2009-09-28,12,D,Mr Patel,Mrs Patel,9355372742,arjun116@school.edu,Delhi,57,51,56,26,66,51,72,54,64,440,Needs Improvement
+118,218,ADM0118,Aryan,Pandey,Male,2008-02-18,12,C,Mr Pandey,Mrs Pandey,9940202345,aryan117@school.edu,Lucknow,62,27,57,22,32,74,75,50,50,387,Needs Improvement
+119,219,ADM0119,Aryan,Patel,Male,2009-02-09,11,B,Mr Patel,Mrs Patel,9252115779,aryan118@school.edu,Lucknow,65,32,74,69,67,16,41,50,31,380,Needs Improvement
+120,220,ADM0120,Sneha,Pandey,Female,2009-03-22,11,D,Mr Pandey,Mrs Pandey,9123751860,sneha119@school.edu,Bhopal,64,68,43,46,48,43,34,59,49,390,Needs Improvement
+121,221,ADM0121,Isha,Joshi,Female,2009-04-11,12,C,Mr Joshi,Mrs Joshi,9100530970,isha120@school.edu,Delhi,73,30,58,74,66,31,54,51,70,434,Needs Improvement
+122,222,ADM0122,Vikas,Kumar,Male,2009-06-16,10,B,Mr Kumar,Mrs Kumar,9137335579,vikas121@school.edu,Delhi,67,42,46,31,19,69,47,26,70,350,Needs Improvement
+123,223,ADM0123,Rohan,Pandey,Male,2009-12-14,10,C,Mr Pandey,Mrs Pandey,9844428583,rohan122@school.edu,Kanpur,75,69,75,30,29,48,65,45,61,422,Needs Improvement
+124,224,ADM0124,Rohan,Singh,Male,2008-04-15,10,D,Mr Singh,Mrs Singh,9728957893,rohan123@school.edu,Lucknow,79,19,44,28,64,47,67,21,63,353,Needs Improvement
+125,225,ADM0125,Sneha,Patel,Female,2009-11-21,11,A,Mr Patel,Mrs Patel,9687351113,sneha124@school.edu,Bhopal,76,50,64,28,54,30,51,74,72,423,Needs Improvement
+126,226,ADM0126,Ananya,Verma,Female,2008-07-27,10,C,Mr Verma,Mrs Verma,9442250414,ananya125@school.edu,Noida,75,27,58,55,48,71,41,62,16,378,Needs Improvement
+127,227,ADM0127,Aryan,Das,Male,2008-12-27,11,D,Mr Das,Mrs Das,9091940790,aryan126@school.edu,Kanpur,77,41,69,56,52,32,61,25,41,377,Needs Improvement
+128,228,ADM0128,Priya,Sharma,Female,2008-10-22,12,D,Mr Sharma,Mrs Sharma,9231737308,priya127@school.edu,Noida,82,75,31,19,66,74,59,44,48,416,Needs Improvement
+129,229,ADM0129,Aryan,Gupta,Male,2008-06-27,9,A,Mr Gupta,Mrs Gupta,9942383994,aryan128@school.edu,Indore,69,58,40,51,71,22,47,58,54,401,Needs Improvement
+130,230,ADM0130,Rahul,Yadav,Male,2009-05-09,10,D,Mr Yadav,Mrs Yadav,9385653293,rahul129@school.edu,Jaipur,62,58,50,58,32,75,31,19,68,391,Needs Improvement
+131,231,ADM0131,Pooja,Verma,Female,2008-03-13,12,C,Mr Verma,Mrs Verma,9029867480,pooja130@school.edu,Noida,81,70,33,50,59,69,57,68,45,451,Needs Improvement
+132,232,ADM0132,Nikhil,Kumar,Male,2008-11-09,10,C,Mr Kumar,Mrs Kumar,9153024817,nikhil131@school.edu,Bhopal,82,47,24,49,25,65,75,67,15,367,Needs Improvement
+133,233,ADM0133,Aman,Sharma,Male,2009-08-29,10,C,Mr Sharma,Mrs Sharma,9565372163,aman132@school.edu,Agra,70,29,71,42,23,71,59,66,67,428,Needs Improvement
+134,234,ADM0134,Meera,Pandey,Female,2008-05-29,12,B,Mr Pandey,Mrs Pandey,9068931732,meera133@school.edu,Lucknow,59,44,22,19,59,63,48,61,16,332,Needs Improvement
+135,235,ADM0135,Vikas,Das,Male,2008-04-02,11,B,Mr Das,Mrs Das,9640844095,vikas134@school.edu,Kanpur,67,73,44,29,40,47,63,51,62,409,Needs Improvement
+136,236,ADM0136,Kiran,Joshi,Female,2009-07-12,11,D,Mr Joshi,Mrs Joshi,9039412694,kiran135@school.edu,Kanpur,75,45,43,62,47,54,67,75,26,419,Needs Improvement
+137,237,ADM0137,Priya,Joshi,Female,2009-03-17,12,B,Mr Joshi,Mrs Joshi,9729644734,priya136@school.edu,Kanpur,57,23,41,64,34,31,52,58,50,353,Needs Improvement
+138,238,ADM0138,Arjun,Patel,Male,2009-05-25,12,B,Mr Patel,Mrs Patel,9053146768,arjun137@school.edu,Agra,80,69,42,20,24,70,59,24,71,379,Needs Improvement
+139,239,ADM0139,Rohan,Das,Male,2009-04-02,11,B,Mr Das,Mrs Das,9159286420,rohan138@school.edu,Indore,60,68,44,41,55,22,30,21,66,347,Needs Improvement
+140,240,ADM0140,Isha,Kumar,Female,2008-06-16,11,A,Mr Kumar,Mrs Kumar,9434648726,isha139@school.edu,Noida,80,66,71,33,70,61,70,22,63,456,Needs Improvement
+141,241,ADM0141,Sahil,Yadav,Male,2009-03-18,10,B,Mr Yadav,Mrs Yadav,9709205206,sahil140@school.edu,Noida,59,51,69,53,57,69,69,58,25,451,Needs Improvement
+142,242,ADM0142,Aman,Kumar,Male,2009-12-25,11,A,Mr Kumar,Mrs Kumar,9402332501,aman141@school.edu,Agra,68,60,42,71,49,71,42,26,26,387,Needs Improvement
+143,243,ADM0143,Nikhil,Patel,Male,2009-01-28,10,C,Mr Patel,Mrs Patel,9007525138,nikhil142@school.edu,Indore,59,27,51,67,53,44,50,26,63,381,Needs Improvement
+144,244,ADM0144,Vikas,Das,Male,2009-07-08,10,B,Mr Das,Mrs Das,9103280707,vikas143@school.edu,Jaipur,59,62,68,48,44,27,56,31,70,406,Needs Improvement
+145,245,ADM0145,Arjun,Patel,Male,2008-05-26,9,A,Mr Patel,Mrs Patel,9430852457,arjun144@school.edu,Agra,62,23,53,63,42,69,30,34,67,381,Needs Improvement
+146,246,ADM0146,Neha,Pandey,Female,2009-06-02,11,B,Mr Pandey,Mrs Pandey,9403321003,neha145@school.edu,Agra,57,20,50,67,44,74,53,73,55,436,Needs Improvement
+147,247,ADM0147,Neha,Gupta,Female,2009-08-18,11,A,Mr Gupta,Mrs Gupta,9773224056,neha146@school.edu,Noida,72,16,63,69,66,31,64,22,48,379,Needs Improvement
+148,248,ADM0148,Rohan,Sharma,Male,2009-04-12,11,A,Mr Sharma,Mrs Sharma,9476178330,rohan147@school.edu,Lucknow,78,24,59,41,48,20,51,50,65,358,Needs Improvement
+149,249,ADM0149,Priya,Singh,Female,2008-08-17,12,B,Mr Singh,Mrs Singh,9706540626,priya148@school.edu,Delhi,77,48,53,51,26,65,17,63,34,357,Needs Improvement
+150,250,ADM0150,Priya,Kumar,Female,2009-10-09,10,A,Mr Kumar,Mrs Kumar,9218216025,priya149@school.edu,Indore,64,55,19,40,50,50,22,18,52,306,Needs Improvement
+151,251,ADM0151,Arjun,Kumar,Male,2008-09-25,10,C,Mr Kumar,Mrs Kumar,9823166804,arjun150@school.edu,Agra,57,42,28,48,22,49,21,42,63,315,Needs Improvement
+152,252,ADM0152,Vikas,Pandey,Male,2009-06-19,9,D,Mr Pandey,Mrs Pandey,9050105844,vikas151@school.edu,Noida,59,46,24,70,43,58,71,32,43,387,Needs Improvement
+153,253,ADM0153,Ananya,Singh,Female,2009-11-26,12,B,Mr Singh,Mrs Singh,9662831863,ananya152@school.edu,Lucknow,62,29,66,71,67,70,50,73,40,466,Needs Improvement
+154,254,ADM0154,Meera,Verma,Female,2008-07-03,12,D,Mr Verma,Mrs Verma,9678429963,meera153@school.edu,Indore,77,62,72,50,51,61,17,44,55,412,Needs Improvement
+155,255,ADM0155,Isha,Yadav,Female,2009-11-11,11,B,Mr Yadav,Mrs Yadav,9391219893,isha154@school.edu,Noida,73,25,50,60,64,62,23,26,54,364,Needs Improvement
+156,256,ADM0156,Aman,Gupta,Male,2008-06-03,9,C,Mr Gupta,Mrs Gupta,9682988693,aman155@school.edu,Agra,64,68,48,32,15,68,59,16,62,368,Needs Improvement
+157,257,ADM0157,Aryan,Kumar,Male,2008-02-15,9,A,Mr Kumar,Mrs Kumar,9160849190,aryan156@school.edu,Delhi,57,46,62,67,25,66,34,46,60,406,Needs Improvement
+158,258,ADM0158,Vikas,Das,Male,2009-06-13,12,A,Mr Das,Mrs Das,9187292373,vikas157@school.edu,Kanpur,78,48,32,42,73,51,53,19,57,375,Needs Improvement
+159,259,ADM0159,Rahul,Verma,Male,2009-06-05,10,B,Mr Verma,Mrs Verma,9914576100,rahul158@school.edu,Agra,72,60,41,49,62,73,41,62,22,410,Needs Improvement
+160,260,ADM0160,Meera,Das,Female,2008-11-21,10,A,Mr Das,Mrs Das,9024448478,meera159@school.edu,Agra,59,40,72,56,64,51,64,18,52,417,Needs Improvement
+161,261,ADM0161,Priya,Sharma,Female,2008-02-03,12,C,Mr Sharma,Mrs Sharma,9092307585,priya160@school.edu,Delhi,60,66,46,47,32,43,52,57,58,401,Needs Improvement
+162,262,ADM0162,Kiran,Pandey,Female,2009-09-14,11,B,Mr Pandey,Mrs Pandey,9505845444,kiran161@school.edu,Agra,74,50,67,55,15,72,58,70,34,421,Needs Improvement
+163,263,ADM0163,Sahil,Kumar,Male,2008-11-09,10,D,Mr Kumar,Mrs Kumar,9888284406,sahil162@school.edu,Noida,60,63,65,32,74,33,19,70,73,429,Needs Improvement
+164,264,ADM0164,Sahil,Joshi,Male,2009-10-12,12,B,Mr Joshi,Mrs Joshi,9167723258,sahil163@school.edu,Lucknow,81,52,65,74,42,44,63,56,17,413,Needs Improvement
+165,265,ADM0165,Vikas,Yadav,Male,2008-02-15,10,C,Mr Yadav,Mrs Yadav,9916784182,vikas164@school.edu,Delhi,62,52,21,33,60,65,44,22,58,355,Needs Improvement
+166,266,ADM0166,Kiran,Gupta,Female,2009-08-29,11,B,Mr Gupta,Mrs Gupta,9392360779,kiran165@school.edu,Indore,74,58,42,21,61,64,73,49,69,437,Needs Improvement
+167,267,ADM0167,Meera,Singh,Female,2009-02-04,10,A,Mr Singh,Mrs Singh,9368577083,meera166@school.edu,Noida,61,72,27,28,70,70,71,57,54,449,Needs Improvement
+168,268,ADM0168,Pooja,Verma,Female,2009-07-12,10,D,Mr Verma,Mrs Verma,9604659906,pooja167@school.edu,Bhopal,71,30,43,73,60,51,41,71,68,437,Needs Improvement
+169,269,ADM0169,Vikas,Yadav,Male,2008-01-08,9,A,Mr Yadav,Mrs Yadav,9339776340,vikas168@school.edu,Lucknow,60,60,22,19,28,66,62,53,74,384,Needs Improvement
+170,270,ADM0170,Kiran,Verma,Female,2009-02-12,9,B,Mr Verma,Mrs Verma,9172211319,kiran169@school.edu,Indore,61,25,71,42,65,31,18,53,64,369,Needs Improvement
+171,271,ADM0171,Rohan,Yadav,Male,2008-08-07,9,D,Mr Yadav,Mrs Yadav,9379514472,rohan170@school.edu,Noida,81,63,27,63,47,46,57,44,49,396,Needs Improvement
+172,272,ADM0172,Nikhil,Das,Male,2008-09-01,10,D,Mr Das,Mrs Das,9643742687,nikhil171@school.edu,Kanpur,81,70,44,45,45,49,41,42,20,356,Needs Improvement
+173,273,ADM0173,Neha,Yadav,Female,2008-06-13,9,A,Mr Yadav,Mrs Yadav,9774482302,neha172@school.edu,Bhopal,80,67,54,34,70,51,49,43,70,438,Needs Improvement
+174,274,ADM0174,Aman,Das,Male,2008-05-04,11,D,Mr Das,Mrs Das,9815660717,aman173@school.edu,Bhopal,73,42,56,55,58,34,31,68,50,394,Needs Improvement
+175,275,ADM0175,Nikhil,Joshi,Male,2008-10-27,10,D,Mr Joshi,Mrs Joshi,9860224059,nikhil174@school.edu,Indore,68,26,25,49,54,63,30,66,71,384,Needs Improvement
+176,276,ADM0176,Meera,Gupta,Female,2008-06-21,10,C,Mr Gupta,Mrs Gupta,9109369990,meera175@school.edu,Jaipur,78,73,63,57,60,57,46,73,25,454,Needs Improvement
+177,277,ADM0177,Isha,Pandey,Female,2009-11-05,10,C,Mr Pandey,Mrs Pandey,9522832965,isha176@school.edu,Bhopal,61,26,40,56,48,32,41,27,72,342,Needs Improvement
+178,278,ADM0178,Isha,Yadav,Female,2008-09-28,12,A,Mr Yadav,Mrs Yadav,9404780393,isha177@school.edu,Kanpur,79,54,59,50,25,16,60,54,58,376,Needs Improvement
+179,279,ADM0179,Pooja,Pandey,Female,2008-04-03,9,B,Mr Pandey,Mrs Pandey,9974225955,pooja178@school.edu,Indore,79,72,61,43,49,34,69,75,71,474,Needs Improvement
+180,280,ADM0180,Isha,Gupta,Female,2008-02-05,12,A,Mr Gupta,Mrs Gupta,9804237917,isha179@school.edu,Noida,62,68,57,63,66,33,26,58,67,438,Needs Improvement
+181,281,ADM0181,Kiran,Patel,Female,2009-09-04,11,B,Mr Patel,Mrs Patel,9016159789,kiran180@school.edu,Agra,61,34,68,32,69,15,71,57,45,391,Needs Improvement
+182,282,ADM0182,Sneha,Patel,Female,2009-07-14,12,C,Mr Patel,Mrs Patel,9098682395,sneha181@school.edu,Jaipur,66,62,43,40,74,34,33,40,46,372,Needs Improvement
+183,283,ADM0183,Rohan,Sharma,Male,2009-05-19,9,A,Mr Sharma,Mrs Sharma,9204125333,rohan182@school.edu,Delhi,81,55,47,17,55,65,28,50,23,340,Needs Improvement
+184,284,ADM0184,Isha,Patel,Female,2008-04-13,9,C,Mr Patel,Mrs Patel,9125865697,isha183@school.edu,Jaipur,78,32,41,63,40,58,21,62,50,367,Needs Improvement
+185,285,ADM0185,Sneha,Verma,Female,2008-02-11,10,B,Mr Verma,Mrs Verma,9760616168,sneha184@school.edu,Agra,61,41,69,19,25,67,63,22,75,381,Needs Improvement
+186,286,ADM0186,Rahul,Joshi,Male,2009-05-09,10,D,Mr Joshi,Mrs Joshi,9225246811,rahul185@school.edu,Kanpur,81,69,29,27,62,53,66,56,64,426,Needs Improvement
+187,287,ADM0187,Sahil,Joshi,Male,2008-09-02,11,C,Mr Joshi,Mrs Joshi,9011559670,sahil186@school.edu,Lucknow,80,22,44,72,54,64,24,19,57,356,Needs Improvement
+188,288,ADM0188,Sahil,Singh,Male,2009-11-25,11,D,Mr Singh,Mrs Singh,9760804322,sahil187@school.edu,Noida,77,72,16,52,28,17,57,73,57,372,Needs Improvement
+189,289,ADM0189,Pooja,Verma,Female,2009-11-14,9,B,Mr Verma,Mrs Verma,9961920004,pooja188@school.edu,Kanpur,57,46,65,75,40,16,69,40,68,419,Needs Improvement
+190,290,ADM0190,Kiran,Sharma,Female,2009-07-01,10,A,Mr Sharma,Mrs Sharma,9517014376,kiran189@school.edu,Delhi,71,73,62,49,33,46,40,74,57,434,Needs Improvement
+191,291,ADM0191,Nikhil,Verma,Male,2008-02-12,10,A,Mr Verma,Mrs Verma,9173471007,nikhil190@school.edu,Jaipur,55,64,66,49,68,75,45,59,17,443,Needs Improvement
+192,292,ADM0192,Isha,Pandey,Female,2008-12-04,10,C,Mr Pandey,Mrs Pandey,9970004489,isha191@school.edu,Jaipur,66,52,43,58,53,55,71,44,34,410,Needs Improvement
+193,293,ADM0193,Kiran,Kumar,Female,2008-11-26,12,B,Mr Kumar,Mrs Kumar,9939837032,kiran192@school.edu,Agra,63,19,66,42,18,45,33,40,69,332,Needs Improvement
+194,294,ADM0194,Priya,Kumar,Female,2008-08-28,9,C,Mr Kumar,Mrs Kumar,9439759144,priya193@school.edu,Bhopal,80,42,69,60,25,70,48,53,27,394,Needs Improvement
+195,295,ADM0195,Rohan,Singh,Male,2009-06-08,11,D,Mr Singh,Mrs Singh,9158442136,rohan194@school.edu,Lucknow,77,52,21,19,58,43,43,75,61,372,Needs Improvement
+196,296,ADM0196,Priya,Das,Female,2008-10-13,10,D,Mr Das,Mrs Das,9564631706,priya195@school.edu,Bhopal,62,20,71,66,50,29,15,46,44,341,Needs Improvement
+197,297,ADM0197,Aryan,Gupta,Male,2008-07-10,11,B,Mr Gupta,Mrs Gupta,9937802060,aryan196@school.edu,Agra,58,72,34,51,31,71,70,42,62,433,Needs Improvement
+198,298,ADM0198,Meera,Yadav,Female,2009-02-02,9,A,Mr Yadav,Mrs Yadav,9875381339,meera197@school.edu,Bhopal,76,58,16,67,42,58,71,32,18,362,Needs Improvement
+199,299,ADM0199,Ananya,Joshi,Female,2008-12-20,9,A,Mr Joshi,Mrs Joshi,9817260171,ananya198@school.edu,Indore,82,46,57,45,23,40,62,48,44,365,Needs Improvement
+200,300,ADM0200,Rahul,Das,Male,2008-12-02,10,C,Mr Das,Mrs Das,9335077151,rahul199@school.edu,Indore,80,23,65,64,73,63,50,45,60,443,Needs Improvement
+201,301,ADM0201,Vikas,Sharma,Male,2009-11-28,9,D,Mr Sharma,Mrs Sharma,9948115623,vikas200@school.edu,Noida,77,75,40,59,50,44,15,18,20,321,Needs Improvement
+202,302,ADM0202,Neha,Yadav,Female,2008-11-15,12,A,Mr Yadav,Mrs Yadav,9652040083,neha201@school.edu,Noida,74,55,69,52,32,62,61,19,64,414,Needs Improvement
+203,303,ADM0203,Pooja,Das,Female,2008-01-10,9,B,Mr Das,Mrs Das,9198427485,pooja202@school.edu,Bhopal,65,49,27,15,53,53,46,54,48,345,Needs Improvement
+204,304,ADM0204,Sneha,Singh,Female,2008-12-14,11,C,Mr Singh,Mrs Singh,9147206520,sneha203@school.edu,Bhopal,64,40,50,46,19,44,67,28,53,347,Needs Improvement
+205,305,ADM0205,Ananya,Joshi,Female,2008-06-07,11,B,Mr Joshi,Mrs Joshi,9949544123,ananya204@school.edu,Noida,55,61,66,44,17,60,30,25,55,358,Needs Improvement
+206,306,ADM0206,Nikhil,Yadav,Male,2009-09-01,10,B,Mr Yadav,Mrs Yadav,9204784180,nikhil205@school.edu,Bhopal,59,61,45,58,20,65,53,60,63,425,Needs Improvement
+207,307,ADM0207,Sahil,Das,Male,2008-01-30,9,C,Mr Das,Mrs Das,9386690583,sahil206@school.edu,Delhi,78,18,54,74,64,29,54,73,55,421,Needs Improvement
+208,308,ADM0208,Vikas,Pandey,Male,2008-10-19,9,D,Mr Pandey,Mrs Pandey,9301690008,vikas207@school.edu,Indore,73,57,49,63,18,23,46,72,54,382,Needs Improvement
+209,309,ADM0209,Kiran,Joshi,Female,2009-01-10,12,A,Mr Joshi,Mrs Joshi,9217072309,kiran208@school.edu,Bhopal,73,49,70,45,28,55,51,31,65,394,Needs Improvement
+210,310,ADM0210,Pooja,Sharma,Female,2009-06-09,10,D,Mr Sharma,Mrs Sharma,9834798723,pooja209@school.edu,Kanpur,81,56,70,46,72,53,15,29,54,395,Needs Improvement
+211,311,ADM0211,Aryan,Pandey,Male,2009-04-24,11,A,Mr Pandey,Mrs Pandey,9878773887,aryan210@school.edu,Agra,56,34,41,23,49,64,47,60,48,366,Needs Improvement
+212,312,ADM0212,Ananya,Verma,Female,2008-10-08,10,C,Mr Verma,Mrs Verma,9292414283,ananya211@school.edu,Delhi,76,41,47,71,32,71,69,67,71,469,Needs Improvement
+213,313,ADM0213,Rohan,Singh,Male,2009-05-29,10,C,Mr Singh,Mrs Singh,9160599137,rohan212@school.edu,Agra,66,69,71,44,62,71,27,61,48,453,Needs Improvement
+214,314,ADM0214,Vikas,Sharma,Male,2008-06-20,11,D,Mr Sharma,Mrs Sharma,9128824628,vikas213@school.edu,Jaipur,65,61,55,33,40,46,57,60,75,427,Needs Improvement
+215,315,ADM0215,Meera,Gupta,Female,2009-02-14,12,D,Mr Gupta,Mrs Gupta,9709993480,meera214@school.edu,Bhopal,81,23,54,61,15,45,70,60,34,362,Needs Improvement
+216,316,ADM0216,Priya,Patel,Female,2008-05-02,10,C,Mr Patel,Mrs Patel,9162306190,priya215@school.edu,Indore,80,48,17,19,74,43,67,60,51,379,Needs Improvement
+217,317,ADM0217,Vikas,Singh,Male,2008-09-14,11,B,Mr Singh,Mrs Singh,9890898614,vikas216@school.edu,Bhopal,67,67,15,68,59,73,41,41,50,414,Needs Improvement
+218,318,ADM0218,Meera,Verma,Female,2009-02-04,9,D,Mr Verma,Mrs Verma,9427626829,meera217@school.edu,Bhopal,58,67,66,66,16,61,44,51,41,412,Needs Improvement
+219,319,ADM0219,Priya,Yadav,Female,2009-06-21,10,A,Mr Yadav,Mrs Yadav,9275466799,priya218@school.edu,Kanpur,79,64,68,49,64,73,21,56,29,424,Needs Improvement
+220,320,ADM0220,Pooja,Gupta,Female,2008-12-20,11,C,Mr Gupta,Mrs Gupta,9931615026,pooja219@school.edu,Kanpur,57,17,32,16,48,62,59,67,60,361,Needs Improvement
+221,321,ADM0221,Vikas,Pandey,Male,2008-12-07,10,C,Mr Pandey,Mrs Pandey,9449347131,vikas220@school.edu,Jaipur,79,87,98,70,92,55,71,75,80,628,Excellent
+222,322,ADM0222,Kiran,Joshi,Female,2008-09-04,11,B,Mr Joshi,Mrs Joshi,9788692619,kiran221@school.edu,Lucknow,86,84,95,56,66,63,62,93,71,590,Satisfactory
+223,323,ADM0223,Neha,Verma,Female,2009-12-14,12,D,Mr Verma,Mrs Verma,9377130194,neha222@school.edu,Jaipur,97,99,69,78,83,92,54,100,92,667,Good
+224,324,ADM0224,Priya,Gupta,Female,2008-06-01,9,A,Mr Gupta,Mrs Gupta,9319221824,priya223@school.edu,Indore,79,46,72,68,68,88,47,49,66,504,Good
+225,325,ADM0225,Isha,Gupta,Female,2009-08-12,12,C,Mr Gupta,Mrs Gupta,9796356273,isha224@school.edu,Delhi,90,100,75,65,61,61,83,65,62,572,Good
+226,326,ADM0226,Isha,Singh,Female,2009-11-19,11,D,Mr Singh,Mrs Singh,9287941251,isha225@school.edu,Delhi,91,81,82,99,48,97,78,57,54,596,Satisfactory
+227,327,ADM0227,Aman,Yadav,Male,2009-11-24,9,A,Mr Yadav,Mrs Yadav,9833735006,aman226@school.edu,Jaipur,82,81,64,50,67,55,90,81,57,545,Satisfactory
+228,328,ADM0228,Neha,Joshi,Female,2009-03-24,10,A,Mr Joshi,Mrs Joshi,9510109140,neha227@school.edu,Bhopal,98,82,54,52,79,67,81,77,47,539,Very Good
+229,329,ADM0229,Priya,Singh,Female,2008-09-29,9,A,Mr Singh,Mrs Singh,9721505255,priya228@school.edu,Kanpur,79,74,71,53,59,58,61,45,87,508,Satisfactory
+230,330,ADM0230,Meera,Das,Female,2009-06-17,9,A,Mr Das,Mrs Das,9673521642,meera229@school.edu,Kanpur,98,60,82,93,68,100,65,54,88,610,Very Good
+231,331,ADM0231,Meera,Gupta,Female,2009-05-17,12,C,Mr Gupta,Mrs Gupta,9825747613,meera230@school.edu,Agra,76,94,80,51,87,50,98,68,77,605,Very Good
+232,332,ADM0232,Aman,Das,Male,2009-07-22,9,D,Mr Das,Mrs Das,9161744948,aman231@school.edu,Delhi,94,53,90,91,74,80,70,82,88,628,Excellent
+233,333,ADM0233,Ananya,Gupta,Female,2009-01-21,9,D,Mr Gupta,Mrs Gupta,9044279386,ananya232@school.edu,Noida,93,82,89,73,53,98,91,60,49,595,Satisfactory
+234,334,ADM0234,Vikas,Joshi,Male,2009-01-12,11,B,Mr Joshi,Mrs Joshi,9470374195,vikas233@school.edu,Kanpur,99,91,72,54,92,58,48,79,73,567,Very Good
+235,335,ADM0235,Vikas,Singh,Male,2008-04-27,10,A,Mr Singh,Mrs Singh,9833779818,vikas234@school.edu,Jaipur,96,71,80,79,90,59,84,50,86,599,Excellent
+236,336,ADM0236,Neha,Pandey,Female,2009-07-31,12,C,Mr Pandey,Mrs Pandey,9117818500,neha235@school.edu,Bhopal,84,47,61,78,68,64,94,55,59,526,Very Good
+237,337,ADM0237,Ananya,Singh,Female,2008-02-23,10,B,Mr Singh,Mrs Singh,9135839032,ananya236@school.edu,Agra,93,81,50,63,64,89,58,88,68,561,Good
+238,338,ADM0238,Rohan,Patel,Male,2008-11-19,11,C,Mr Patel,Mrs Patel,9447820032,rohan237@school.edu,Indore,78,79,97,84,100,70,57,55,64,606,Excellent
+239,339,ADM0239,Sneha,Das,Female,2009-06-01,12,D,Mr Das,Mrs Das,9514925767,sneha238@school.edu,Jaipur,76,75,55,84,90,84,56,54,89,587,Satisfactory
+240,340,ADM0240,Arjun,Das,Male,2008-04-14,9,A,Mr Das,Mrs Das,9054366087,arjun239@school.edu,Bhopal,76,84,76,62,48,91,52,49,59,521,Excellent
+241,341,ADM0241,Kiran,Gupta,Female,2009-03-02,12,D,Mr Gupta,Mrs Gupta,9294889830,kiran240@school.edu,Jaipur,96,72,83,74,74,47,52,51,81,534,Satisfactory
+242,342,ADM0242,Vikas,Joshi,Male,2009-03-28,12,D,Mr Joshi,Mrs Joshi,9780789135,vikas241@school.edu,Delhi,93,89,68,79,61,48,80,92,86,603,Excellent
+243,343,ADM0243,Ananya,Patel,Female,2009-08-11,12,B,Mr Patel,Mrs Patel,9120400842,ananya242@school.edu,Jaipur,77,61,94,68,86,95,65,53,50,572,Good
+244,344,ADM0244,Meera,Gupta,Female,2008-12-22,11,B,Mr Gupta,Mrs Gupta,9141562520,meera243@school.edu,Jaipur,79,66,99,91,55,53,73,87,66,590,Very Good
+245,345,ADM0245,Rohan,Yadav,Male,2009-04-06,10,D,Mr Yadav,Mrs Yadav,9411770577,rohan244@school.edu,Delhi,96,71,97,67,64,80,68,59,79,585,Good
+246,346,ADM0246,Arjun,Verma,Male,2009-04-19,9,C,Mr Verma,Mrs Verma,9603882016,arjun245@school.edu,Lucknow,93,58,47,82,86,47,81,70,61,532,Good
+247,347,ADM0247,Aman,Yadav,Male,2008-02-29,10,B,Mr Yadav,Mrs Yadav,9009416138,aman246@school.edu,Bhopal,90,79,59,66,85,61,100,65,61,576,Good
+248,348,ADM0248,Kiran,Joshi,Female,2008-03-04,12,B,Mr Joshi,Mrs Joshi,9824937014,kiran247@school.edu,Delhi,75,79,61,54,56,73,48,95,48,514,Satisfactory
+249,349,ADM0249,Aman,Verma,Male,2009-07-26,9,C,Mr Verma,Mrs Verma,9029949670,aman248@school.edu,Kanpur,76,73,67,55,47,98,67,72,63,542,Good
+250,350,ADM0250,Sneha,Gupta,Female,2008-04-03,9,B,Mr Gupta,Mrs Gupta,9947543297,sneha249@school.edu,Bhopal,92,52,47,94,100,54,72,53,85,557,Satisfactory
+251,351,ADM0251,Sahil,Kumar,Male,2009-10-31,9,C,Mr Kumar,Mrs Kumar,9589791022,sahil250@school.edu,Noida,98,82,73,97,76,79,100,89,53,649,Very Good
+252,352,ADM0252,Vikas,Verma,Male,2009-01-20,10,B,Mr Verma,Mrs Verma,9644483867,vikas251@school.edu,Bhopal,82,49,87,93,58,89,61,58,57,552,Satisfactory
+253,353,ADM0253,Aryan,Singh,Male,2009-08-16,12,C,Mr Singh,Mrs Singh,9648735456,aryan252@school.edu,Kanpur,98,77,76,73,95,54,78,92,95,640,Satisfactory
+254,354,ADM0254,Nikhil,Verma,Male,2008-11-16,9,A,Mr Verma,Mrs Verma,9957261200,nikhil253@school.edu,Kanpur,77,49,59,57,74,82,45,67,62,495,Very Good
+255,355,ADM0255,Nikhil,Patel,Male,2009-03-26,11,C,Mr Patel,Mrs Patel,9258018606,nikhil254@school.edu,Lucknow,98,70,99,71,88,99,79,54,87,647,Excellent
+256,356,ADM0256,Vikas,Das,Male,2009-06-15,9,C,Mr Das,Mrs Das,9350669155,vikas255@school.edu,Indore,78,89,73,91,52,48,79,72,74,578,Excellent
+257,357,ADM0257,Priya,Gupta,Female,2009-04-16,10,B,Mr Gupta,Mrs Gupta,9552298959,priya256@school.edu,Bhopal,80,46,64,64,87,57,47,100,86,551,Excellent
+258,358,ADM0258,Vikas,Gupta,Male,2008-03-09,11,A,Mr Gupta,Mrs Gupta,9166554948,vikas257@school.edu,Noida,84,58,56,49,62,50,51,69,68,463,Good
+259,359,ADM0259,Aman,Patel,Male,2008-12-12,12,B,Mr Patel,Mrs Patel,9230160185,aman258@school.edu,Bhopal,81,50,48,46,52,99,88,69,94,546,Good
+260,360,ADM0260,Kiran,Pandey,Female,2009-11-29,9,C,Mr Pandey,Mrs Pandey,9334164938,kiran259@school.edu,Bhopal,98,56,66,50,49,91,72,78,57,519,Excellent
+261,361,ADM0261,Rohan,Verma,Male,2008-10-11,9,C,Mr Verma,Mrs Verma,9816988412,rohan260@school.edu,Jaipur,76,52,53,51,65,87,99,86,89,582,Very Good
+262,362,ADM0262,Nikhil,Gupta,Male,2009-06-08,12,A,Mr Gupta,Mrs Gupta,9365404577,nikhil261@school.edu,Bhopal,75,83,54,65,70,72,46,72,60,522,Satisfactory
+263,363,ADM0263,Isha,Yadav,Female,2009-08-11,11,A,Mr Yadav,Mrs Yadav,9760297436,isha262@school.edu,Agra,78,85,80,65,75,79,69,90,88,631,Excellent
+264,364,ADM0264,Neha,Gupta,Female,2008-11-09,10,C,Mr Gupta,Mrs Gupta,9147884268,neha263@school.edu,Lucknow,81,81,83,66,97,92,89,74,79,661,Satisfactory
+265,365,ADM0265,Pooja,Kumar,Female,2009-07-14,10,D,Mr Kumar,Mrs Kumar,9351997506,pooja264@school.edu,Indore,78,74,98,88,100,63,50,45,73,591,Very Good
+266,366,ADM0266,Rohan,Kumar,Male,2009-12-17,10,B,Mr Kumar,Mrs Kumar,9268003098,rohan265@school.edu,Lucknow,98,100,58,93,80,70,67,100,74,642,Very Good
+267,367,ADM0267,Aman,Gupta,Male,2008-04-21,11,C,Mr Gupta,Mrs Gupta,9196251256,aman266@school.edu,Delhi,98,55,90,95,63,99,49,94,64,609,Good
+268,368,ADM0268,Pooja,Gupta,Female,2008-04-13,12,B,Mr Gupta,Mrs Gupta,9135824578,pooja267@school.edu,Agra,96,78,60,59,57,95,100,89,91,629,Satisfactory
+269,369,ADM0269,Neha,Verma,Female,2009-03-13,10,C,Mr Verma,Mrs Verma,9031725809,neha268@school.edu,Bhopal,75,55,45,93,98,72,88,98,91,640,Very Good
+270,370,ADM0270,Sneha,Verma,Female,2008-04-16,12,C,Mr Verma,Mrs Verma,9916301197,sneha269@school.edu,Noida,75,56,77,79,55,83,99,58,68,575,Satisfactory
+271,371,ADM0271,Pooja,Das,Female,2008-07-29,11,A,Mr Das,Mrs Das,9264298465,pooja270@school.edu,Lucknow,87,88,98,58,100,82,67,60,99,652,Excellent
+272,372,ADM0272,Isha,Verma,Female,2008-02-23,11,B,Mr Verma,Mrs Verma,9229667402,isha271@school.edu,Jaipur,76,76,73,70,63,76,79,76,45,558,Satisfactory
+273,373,ADM0273,Priya,Gupta,Female,2008-07-19,10,B,Mr Gupta,Mrs Gupta,9608544052,priya272@school.edu,Delhi,97,60,92,63,52,49,89,91,92,588,Very Good
+274,374,ADM0274,Sneha,Verma,Female,2009-02-13,10,D,Mr Verma,Mrs Verma,9924701794,sneha273@school.edu,Agra,76,76,63,99,46,49,87,83,94,597,Good
+275,375,ADM0275,Priya,Joshi,Female,2008-02-04,11,C,Mr Joshi,Mrs Joshi,9502486998,priya274@school.edu,Jaipur,100,85,75,46,55,61,85,68,77,552,Good
+276,376,ADM0276,Priya,Verma,Female,2008-12-04,9,D,Mr Verma,Mrs Verma,9526756500,priya275@school.edu,Lucknow,100,48,53,75,90,75,75,48,58,522,Satisfactory
+277,377,ADM0277,Rahul,Gupta,Male,2008-04-22,11,A,Mr Gupta,Mrs Gupta,9615105026,rahul276@school.edu,Agra,95,55,81,75,65,90,46,82,47,541,Satisfactory
+278,378,ADM0278,Rohan,Das,Male,2008-10-03,11,A,Mr Das,Mrs Das,9997485425,rohan277@school.edu,Delhi,98,62,66,72,74,75,48,79,64,540,Very Good
+279,379,ADM0279,Nikhil,Yadav,Male,2008-02-19,11,C,Mr Yadav,Mrs Yadav,9554119348,nikhil278@school.edu,Indore,92,94,89,65,83,49,82,50,63,575,Good
+280,380,ADM0280,Sneha,Yadav,Female,2009-03-20,10,B,Mr Yadav,Mrs Yadav,9807043413,sneha279@school.edu,Agra,75,99,72,93,92,95,93,82,57,683,Satisfactory
+281,381,ADM0281,Rohan,Yadav,Male,2009-12-20,9,C,Mr Yadav,Mrs Yadav,9231136376,rohan280@school.edu,Bhopal,86,73,47,83,81,45,59,92,93,573,Very Good
+282,382,ADM0282,Vikas,Das,Male,2008-10-29,9,D,Mr Das,Mrs Das,9683313802,vikas281@school.edu,Kanpur,98,85,55,81,84,97,69,61,64,596,Good
+283,383,ADM0283,Nikhil,Das,Male,2008-01-21,10,D,Mr Das,Mrs Das,9702137485,nikhil282@school.edu,Bhopal,94,57,75,54,88,99,85,61,96,615,Good
+284,384,ADM0284,Rohan,Yadav,Male,2009-07-29,12,C,Mr Yadav,Mrs Yadav,9971506653,rohan283@school.edu,Jaipur,81,97,47,46,74,98,95,99,89,645,Excellent
+285,385,ADM0285,Meera,Kumar,Female,2008-10-28,9,C,Mr Kumar,Mrs Kumar,9819567352,meera284@school.edu,Lucknow,80,54,60,79,97,69,81,56,64,560,Very Good
+286,386,ADM0286,Rahul,Gupta,Male,2008-10-28,9,D,Mr Gupta,Mrs Gupta,9467484918,rahul285@school.edu,Jaipur,98,67,49,58,65,48,97,51,81,516,Very Good
+287,387,ADM0287,Ananya,Kumar,Female,2008-07-14,9,C,Mr Kumar,Mrs Kumar,9828354190,ananya286@school.edu,Agra,82,74,83,49,72,71,47,80,79,555,Excellent
+288,388,ADM0288,Neha,Yadav,Female,2008-09-08,12,B,Mr Yadav,Mrs Yadav,9573108933,neha287@school.edu,Delhi,96,91,65,71,81,68,98,90,74,638,Very Good
+289,389,ADM0289,Sahil,Kumar,Male,2008-08-21,11,B,Mr Kumar,Mrs Kumar,9503215138,sahil288@school.edu,Delhi,75,92,59,99,83,55,64,89,65,606,Satisfactory
+290,390,ADM0290,Arjun,Das,Male,2009-03-31,11,B,Mr Das,Mrs Das,9281133721,arjun289@school.edu,Agra,81,89,75,93,95,80,83,95,46,656,Excellent
+291,391,ADM0291,Ananya,Das,Female,2009-08-09,12,C,Mr Das,Mrs Das,9577946108,ananya290@school.edu,Delhi,80,57,52,100,48,89,70,89,89,594,Satisfactory
+292,392,ADM0292,Pooja,Pandey,Female,2008-02-18,11,C,Mr Pandey,Mrs Pandey,9711279110,pooja291@school.edu,Bhopal,90,49,79,67,68,84,51,77,75,550,Satisfactory
+293,393,ADM0293,Pooja,Patel,Female,2008-10-14,9,C,Mr Patel,Mrs Patel,9874044644,pooja292@school.edu,Jaipur,82,63,61,79,73,45,86,79,69,555,Very Good
+294,394,ADM0294,Neha,Singh,Female,2009-08-02,11,C,Mr Singh,Mrs Singh,9442217153,neha293@school.edu,Bhopal,94,70,89,80,81,56,90,66,73,605,Excellent
+295,395,ADM0295,Pooja,Kumar,Female,2008-09-22,9,A,Mr Kumar,Mrs Kumar,9029886803,pooja294@school.edu,Indore,88,54,77,52,73,86,71,82,93,588,Excellent
+296,396,ADM0296,Arjun,Gupta,Male,2008-07-15,9,B,Mr Gupta,Mrs Gupta,9444686178,arjun295@school.edu,Agra,79,89,52,76,49,60,95,74,97,592,Excellent
+297,397,ADM0297,Aryan,Sharma,Male,2009-09-17,9,A,Mr Sharma,Mrs Sharma,9684855671,aryan296@school.edu,Agra,83,95,49,52,80,67,71,100,87,601,Satisfactory
+298,398,ADM0298,Ananya,Patel,Female,2009-11-29,12,B,Mr Patel,Mrs Patel,9148754722,ananya297@school.edu,Kanpur,100,88,65,55,50,74,96,60,53,541,Good
+299,399,ADM0299,Nikhil,Kumar,Male,2008-10-19,11,A,Mr Kumar,Mrs Kumar,9919083274,nikhil298@school.edu,Delhi,100,98,46,46,49,96,99,66,81,581,Satisfactory
+300,400,ADM0300,Ananya,Das,Female,2009-04-07,11,B,Mr Das,Mrs Das,9510313945,ananya299@school.edu,Jaipur,87,98,69,65,59,71,94,85,68,609,Excellent
+301,401,ADM0301,Isha,Patel,Female,2008-10-06,10,C,Mr Patel,Mrs Patel,9855653439,isha300@school.edu,Lucknow,83,96,99,77,82,62,95,55,45,611,Excellent
+302,402,ADM0302,Rohan,Das,Male,2009-05-25,10,D,Mr Das,Mrs Das,9957113265,rohan301@school.edu,Bhopal,89,68,84,54,63,81,82,98,49,579,Very Good
+303,403,ADM0303,Ananya,Joshi,Female,2009-09-20,10,B,Mr Joshi,Mrs Joshi,9382086613,ananya302@school.edu,Noida,78,51,77,79,93,74,63,83,87,607,Satisfactory
+304,404,ADM0304,Kiran,Verma,Female,2009-06-02,11,D,Mr Verma,Mrs Verma,9015875167,kiran303@school.edu,Bhopal,100,57,52,63,58,59,78,91,76,534,Good
+305,405,ADM0305,Rohan,Yadav,Male,2008-01-02,9,B,Mr Yadav,Mrs Yadav,9282658405,rohan304@school.edu,Jaipur,90,76,85,66,81,79,66,85,91,629,Satisfactory
+306,406,ADM0306,Arjun,Patel,Male,2009-04-06,10,D,Mr Patel,Mrs Patel,9079201229,arjun305@school.edu,Delhi,94,76,60,92,92,72,88,89,90,659,Excellent
+307,407,ADM0307,Priya,Das,Female,2008-11-27,12,A,Mr Das,Mrs Das,9298011227,priya306@school.edu,Noida,98,95,92,53,62,92,97,59,94,644,Good
+308,408,ADM0308,Priya,Sharma,Female,2008-10-12,10,D,Mr Sharma,Mrs Sharma,9253002139,priya307@school.edu,Agra,85,96,71,76,91,91,51,69,95,640,Very Good
+309,409,ADM0309,Vikas,Kumar,Male,2008-09-21,11,C,Mr Kumar,Mrs Kumar,9384394869,vikas308@school.edu,Noida,77,57,45,69,88,75,62,93,97,586,Good
+310,410,ADM0310,Rahul,Gupta,Male,2008-07-13,9,A,Mr Gupta,Mrs Gupta,9962201071,rahul309@school.edu,Agra,96,64,78,84,61,65,46,78,55,531,Excellent
+311,411,ADM0311,Priya,Patel,Female,2009-11-02,9,D,Mr Patel,Mrs Patel,9774124873,priya310@school.edu,Agra,76,52,48,99,95,94,59,98,48,593,Satisfactory
+312,412,ADM0312,Nikhil,Kumar,Male,2008-04-15,10,D,Mr Kumar,Mrs Kumar,9346323268,nikhil311@school.edu,Delhi,90,70,92,66,76,58,75,76,48,561,Satisfactory
+313,413,ADM0313,Arjun,Joshi,Male,2008-07-13,10,D,Mr Joshi,Mrs Joshi,9802837802,arjun312@school.edu,Jaipur,96,71,86,84,95,74,58,57,100,625,Good
+314,414,ADM0314,Isha,Singh,Female,2008-02-19,11,B,Mr Singh,Mrs Singh,9139995996,isha313@school.edu,Agra,88,87,73,47,73,88,76,49,60,553,Good
+315,415,ADM0315,Ananya,Sharma,Female,2008-08-04,10,A,Mr Sharma,Mrs Sharma,9723768939,ananya314@school.edu,Jaipur,95,99,82,100,48,88,70,52,47,586,Very Good
+316,416,ADM0316,Sneha,Verma,Female,2009-06-24,10,A,Mr Verma,Mrs Verma,9991098185,sneha315@school.edu,Agra,90,81,90,77,75,86,55,93,59,616,Good
+317,417,ADM0317,Sneha,Joshi,Female,2009-09-27,12,A,Mr Joshi,Mrs Joshi,9098304143,sneha316@school.edu,Lucknow,75,58,65,56,94,65,55,61,75,529,Excellent
+318,418,ADM0318,Meera,Yadav,Female,2008-11-12,12,D,Mr Yadav,Mrs Yadav,9899115811,meera317@school.edu,Agra,97,69,57,54,91,94,93,96,68,622,Very Good
+319,419,ADM0319,Vikas,Das,Male,2009-09-06,9,A,Mr Das,Mrs Das,9786742387,vikas318@school.edu,Delhi,92,48,51,64,97,46,52,91,86,535,Very Good
+320,420,ADM0320,Arjun,Verma,Male,2008-10-26,11,D,Mr Verma,Mrs Verma,9746576290,arjun319@school.edu,Lucknow,95,89,71,51,57,53,51,65,84,521,Very Good
+321,421,ADM0321,Nikhil,Singh,Male,2009-04-20,9,B,Mr Singh,Mrs Singh,9770922678,nikhil320@school.edu,Indore,91,85,65,62,55,91,97,64,52,571,Excellent
+322,422,ADM0322,Kiran,Joshi,Female,2009-12-27,12,D,Mr Joshi,Mrs Joshi,9903204598,kiran321@school.edu,Jaipur,79,90,53,54,89,50,59,62,71,528,Satisfactory
+323,423,ADM0323,Priya,Gupta,Female,2009-12-02,12,D,Mr Gupta,Mrs Gupta,9459524472,priya322@school.edu,Indore,98,47,90,81,88,73,73,98,48,598,Excellent
+324,424,ADM0324,Sneha,Gupta,Female,2009-12-04,9,B,Mr Gupta,Mrs Gupta,9026037549,sneha323@school.edu,Kanpur,97,49,73,97,52,90,52,57,53,523,Satisfactory
+325,425,ADM0325,Rohan,Gupta,Male,2008-06-16,11,B,Mr Gupta,Mrs Gupta,9587697374,rohan324@school.edu,Noida,100,74,77,54,47,88,63,87,65,555,Satisfactory
+326,426,ADM0326,Vikas,Yadav,Male,2008-01-22,12,A,Mr Yadav,Mrs Yadav,9290463626,vikas325@school.edu,Indore,97,82,99,66,97,94,62,57,67,624,Very Good
+327,427,ADM0327,Arjun,Verma,Male,2009-08-30,9,D,Mr Verma,Mrs Verma,9461364123,arjun326@school.edu,Lucknow,82,84,56,62,64,94,78,81,56,575,Excellent
+328,428,ADM0328,Ananya,Sharma,Female,2009-06-13,9,D,Mr Sharma,Mrs Sharma,9369996760,ananya327@school.edu,Kanpur,82,96,100,90,50,90,92,46,92,656,Excellent
+329,429,ADM0329,Aman,Yadav,Male,2008-10-15,12,A,Mr Yadav,Mrs Yadav,9059487698,aman328@school.edu,Bhopal,84,74,85,81,48,85,100,66,61,600,Satisfactory
+330,430,ADM0330,Kiran,Pandey,Female,2009-11-02,9,D,Mr Pandey,Mrs Pandey,9455054419,kiran329@school.edu,Agra,80,76,54,83,62,56,76,91,90,588,Satisfactory
+331,431,ADM0331,Arjun,Joshi,Male,2009-11-16,10,A,Mr Joshi,Mrs Joshi,9228404965,arjun330@school.edu,Kanpur,94,84,81,71,98,53,93,63,55,598,Good
+332,432,ADM0332,Sahil,Das,Male,2009-03-15,9,A,Mr Das,Mrs Das,9503516753,sahil331@school.edu,Kanpur,76,88,63,90,81,78,73,46,99,618,Good
+333,433,ADM0333,Vikas,Patel,Male,2009-02-25,9,B,Mr Patel,Mrs Patel,9227669350,vikas332@school.edu,Indore,83,93,73,80,70,55,94,84,47,596,Very Good
+334,434,ADM0334,Nikhil,Kumar,Male,2008-04-16,10,C,Mr Kumar,Mrs Kumar,9512324470,nikhil333@school.edu,Bhopal,76,75,78,55,48,86,66,60,56,524,Very Good
+335,435,ADM0335,Rohan,Joshi,Male,2009-01-04,11,A,Mr Joshi,Mrs Joshi,9513090110,rohan334@school.edu,Kanpur,92,80,85,74,46,55,85,52,61,538,Excellent
+336,436,ADM0336,Aryan,Kumar,Male,2008-07-16,11,A,Mr Kumar,Mrs Kumar,9217946050,aryan335@school.edu,Indore,93,94,89,83,49,66,68,58,96,603,Good
+337,437,ADM0337,Ananya,Yadav,Female,2008-05-23,9,C,Mr Yadav,Mrs Yadav,9429181099,ananya336@school.edu,Jaipur,84,84,48,84,46,87,50,80,68,547,Satisfactory
+338,438,ADM0338,Rahul,Sharma,Male,2008-10-07,10,D,Mr Sharma,Mrs Sharma,9580242112,rahul337@school.edu,Lucknow,84,68,98,54,46,91,69,94,53,573,Good
+339,439,ADM0339,Pooja,Pandey,Female,2009-04-03,9,B,Mr Pandey,Mrs Pandey,9889289212,pooja338@school.edu,Kanpur,88,46,75,80,98,81,98,51,85,614,Satisfactory
+340,440,ADM0340,Aman,Singh,Male,2008-05-12,11,D,Mr Singh,Mrs Singh,9244884520,aman339@school.edu,Jaipur,81,72,84,66,72,81,64,86,66,591,Good
+341,441,ADM0341,Vikas,Verma,Male,2009-01-10,9,A,Mr Verma,Mrs Verma,9913061908,vikas340@school.edu,Jaipur,99,82,100,80,46,98,56,50,65,577,Satisfactory
+342,442,ADM0342,Aman,Joshi,Male,2009-10-11,11,B,Mr Joshi,Mrs Joshi,9004746652,aman341@school.edu,Noida,84,94,75,51,88,95,76,50,80,609,Very Good
+343,443,ADM0343,Neha,Pandey,Female,2008-12-22,11,A,Mr Pandey,Mrs Pandey,9028699619,neha342@school.edu,Bhopal,92,49,82,53,61,81,57,75,55,513,Satisfactory
+344,444,ADM0344,Pooja,Joshi,Female,2008-04-26,12,C,Mr Joshi,Mrs Joshi,9047362911,pooja343@school.edu,Noida,84,83,85,78,54,87,97,71,78,633,Excellent
+345,445,ADM0345,Kiran,Gupta,Female,2008-07-02,11,B,Mr Gupta,Mrs Gupta,9608777688,kiran344@school.edu,Kanpur,99,76,67,82,69,58,92,47,52,543,Excellent
+346,446,ADM0346,Pooja,Sharma,Female,2008-11-30,11,D,Mr Sharma,Mrs Sharma,9677513059,pooja345@school.edu,Bhopal,81,52,57,49,95,62,52,78,52,497,Satisfactory
+347,447,ADM0347,Sneha,Sharma,Female,2008-05-16,10,A,Mr Sharma,Mrs Sharma,9431844357,sneha346@school.edu,Agra,96,50,71,86,77,56,59,81,73,553,Good
+348,448,ADM0348,Isha,Yadav,Female,2009-12-15,9,D,Mr Yadav,Mrs Yadav,9322104271,isha347@school.edu,Kanpur,83,64,53,56,54,61,82,97,55,522,Good
+349,449,ADM0349,Priya,Joshi,Female,2009-06-06,9,A,Mr Joshi,Mrs Joshi,9313122743,priya348@school.edu,Bhopal,85,92,47,52,65,91,99,83,66,595,Excellent
+350,450,ADM0350,Ananya,Yadav,Female,2008-07-27,12,B,Mr Yadav,Mrs Yadav,9563183197,ananya349@school.edu,Delhi,85,66,87,47,54,92,78,50,56,530,Excellent
+351,451,ADM0351,Neha,Kumar,Female,2008-02-01,10,A,Mr Kumar,Mrs Kumar,9779686633,neha350@school.edu,Agra,76,76,99,80,56,96,56,62,84,609,Satisfactory
+352,452,ADM0352,Meera,Singh,Female,2008-05-12,10,D,Mr Singh,Mrs Singh,9006302192,meera351@school.edu,Lucknow,88,74,91,47,90,71,74,60,52,559,Very Good
+353,453,ADM0353,Aryan,Yadav,Male,2008-11-14,10,C,Mr Yadav,Mrs Yadav,9019455266,aryan352@school.edu,Noida,79,81,77,93,78,93,81,80,100,683,Satisfactory
+354,454,ADM0354,Isha,Patel,Female,2009-03-18,11,A,Mr Patel,Mrs Patel,9896708515,isha353@school.edu,Lucknow,88,49,46,54,86,59,72,72,99,537,Satisfactory
+355,455,ADM0355,Rahul,Kumar,Male,2008-03-10,11,B,Mr Kumar,Mrs Kumar,9796236142,rahul354@school.edu,Jaipur,100,97,64,68,48,61,56,76,67,537,Excellent
+356,456,ADM0356,Isha,Yadav,Female,2009-10-08,12,C,Mr Yadav,Mrs Yadav,9715963290,isha355@school.edu,Noida,75,94,58,56,61,87,51,70,94,571,Satisfactory
+357,457,ADM0357,Kiran,Gupta,Female,2009-04-10,11,A,Mr Gupta,Mrs Gupta,9848448849,kiran356@school.edu,Noida,97,97,97,78,75,47,100,63,47,604,Good
+358,458,ADM0358,Nikhil,Gupta,Male,2009-04-21,11,C,Mr Gupta,Mrs Gupta,9643927015,nikhil357@school.edu,Agra,78,74,62,86,69,45,92,89,61,578,Good
+359,459,ADM0359,Priya,Sharma,Female,2009-07-08,12,D,Mr Sharma,Mrs Sharma,9817189711,priya358@school.edu,Bhopal,82,64,88,95,57,88,60,53,84,589,Excellent
+360,460,ADM0360,Aman,Yadav,Male,2009-09-01,11,C,Mr Yadav,Mrs Yadav,9558477736,aman359@school.edu,Delhi,78,52,92,97,72,70,86,93,91,653,Very Good
+361,461,ADM0361,Arjun,Joshi,Male,2008-12-23,11,A,Mr Joshi,Mrs Joshi,9105480653,arjun360@school.edu,Bhopal,95,86,72,67,70,74,99,95,80,643,Good
+362,462,ADM0362,Aryan,Sharma,Male,2009-04-29,9,C,Mr Sharma,Mrs Sharma,9195142130,aryan361@school.edu,Lucknow,88,47,81,52,49,89,56,86,87,547,Satisfactory
+363,463,ADM0363,Vikas,Yadav,Male,2008-05-08,10,B,Mr Yadav,Mrs Yadav,9647171548,vikas362@school.edu,Agra,92,73,59,96,65,96,48,89,93,619,Satisfactory
+364,464,ADM0364,Neha,Sharma,Female,2008-01-04,9,D,Mr Sharma,Mrs Sharma,9294281697,neha363@school.edu,Kanpur,96,80,65,77,55,93,97,79,99,645,Good
+365,465,ADM0365,Isha,Sharma,Female,2009-03-09,10,A,Mr Sharma,Mrs Sharma,9634526233,isha364@school.edu,Bhopal,77,64,90,80,75,69,58,82,88,606,Very Good
+366,466,ADM0366,Vikas,Joshi,Male,2009-04-20,11,A,Mr Joshi,Mrs Joshi,9498019024,vikas365@school.edu,Jaipur,100,88,72,60,54,97,88,89,86,634,Satisfactory
+367,467,ADM0367,Sahil,Joshi,Male,2008-08-09,9,A,Mr Joshi,Mrs Joshi,9463054513,sahil366@school.edu,Kanpur,75,74,94,77,64,61,89,79,66,604,Excellent
+368,468,ADM0368,Meera,Sharma,Female,2008-11-24,12,A,Mr Sharma,Mrs Sharma,9033953977,meera367@school.edu,Agra,98,88,92,84,83,46,61,47,47,548,Satisfactory
+369,469,ADM0369,Pooja,Yadav,Female,2008-03-14,11,C,Mr Yadav,Mrs Yadav,9990310770,pooja368@school.edu,Lucknow,76,74,72,100,97,73,78,56,69,619,Good
+370,470,ADM0370,Neha,Gupta,Female,2008-01-16,10,D,Mr Gupta,Mrs Gupta,9865365970,neha369@school.edu,Agra,79,84,71,87,77,96,87,62,98,662,Very Good
+371,471,ADM0371,Rahul,Pandey,Male,2009-11-01,12,B,Mr Pandey,Mrs Pandey,9704426853,rahul370@school.edu,Bhopal,79,79,96,95,74,59,60,84,49,596,Very Good
+372,472,ADM0372,Isha,Gupta,Female,2009-04-12,9,B,Mr Gupta,Mrs Gupta,9917170832,isha371@school.edu,Agra,81,95,96,78,71,77,63,86,55,621,Satisfactory
+373,473,ADM0373,Aman,Singh,Male,2008-07-17,12,A,Mr Singh,Mrs Singh,9474267481,aman372@school.edu,Delhi,100,57,79,73,67,59,45,75,57,512,Excellent
+374,474,ADM0374,Nikhil,Gupta,Male,2009-05-21,12,A,Mr Gupta,Mrs Gupta,9383769083,nikhil373@school.edu,Lucknow,79,46,56,55,60,77,86,82,55,517,Satisfactory
+375,475,ADM0375,Neha,Yadav,Female,2008-04-12,9,C,Mr Yadav,Mrs Yadav,9571329840,neha374@school.edu,Agra,91,75,91,60,68,71,45,56,94,560,Good
+376,476,ADM0376,Priya,Patel,Female,2009-03-08,10,B,Mr Patel,Mrs Patel,9918587652,priya375@school.edu,Lucknow,86,64,81,92,46,56,60,83,98,580,Good
+377,477,ADM0377,Sahil,Sharma,Male,2009-06-14,11,D,Mr Sharma,Mrs Sharma,9520364932,sahil376@school.edu,Delhi,91,80,54,100,87,68,60,45,47,541,Very Good
+378,478,ADM0378,Aryan,Verma,Male,2008-11-14,12,D,Mr Verma,Mrs Verma,9967888589,aryan377@school.edu,Noida,93,67,90,48,50,67,50,46,87,505,Good
+379,479,ADM0379,Aryan,Kumar,Male,2008-07-10,12,D,Mr Kumar,Mrs Kumar,9888192058,aryan378@school.edu,Noida,76,93,55,89,74,85,61,82,58,597,Satisfactory
+380,480,ADM0380,Priya,Joshi,Female,2008-09-24,10,D,Mr Joshi,Mrs Joshi,9370780161,priya379@school.edu,Bhopal,98,82,54,90,89,73,60,80,97,625,Very Good
+381,481,ADM0381,Ananya,Sharma,Female,2008-12-09,11,D,Mr Sharma,Mrs Sharma,9850270776,ananya380@school.edu,Agra,87,92,97,62,78,91,85,100,85,690,Very Good
+382,482,ADM0382,Rohan,Das,Male,2008-05-27,9,A,Mr Das,Mrs Das,9000782046,rohan381@school.edu,Noida,96,96,53,81,59,90,78,71,62,590,Good
+383,483,ADM0383,Sneha,Gupta,Female,2009-01-15,10,D,Mr Gupta,Mrs Gupta,9956916951,sneha382@school.edu,Agra,96,45,84,50,89,82,88,47,48,533,Satisfactory
+384,484,ADM0384,Sneha,Das,Female,2008-01-31,9,C,Mr Das,Mrs Das,9949928413,sneha383@school.edu,Indore,91,78,94,92,66,70,60,79,99,638,Very Good
+385,485,ADM0385,Neha,Patel,Female,2009-06-05,11,B,Mr Patel,Mrs Patel,9320481492,neha384@school.edu,Agra,78,87,70,81,59,96,90,85,84,652,Very Good
+386,486,ADM0386,Neha,Joshi,Female,2009-02-02,12,A,Mr Joshi,Mrs Joshi,9507370305,neha385@school.edu,Bhopal,100,98,91,62,96,87,82,46,45,607,Satisfactory
+387,487,ADM0387,Isha,Yadav,Female,2008-01-10,11,C,Mr Yadav,Mrs Yadav,9308898069,isha386@school.edu,Bhopal,99,49,74,79,94,68,55,55,45,519,Good
+388,488,ADM0388,Nikhil,Verma,Male,2008-11-05,10,D,Mr Verma,Mrs Verma,9916144653,nikhil387@school.edu,Jaipur,77,78,57,64,56,72,69,51,100,547,Good
+389,489,ADM0389,Priya,Das,Female,2009-12-22,9,D,Mr Das,Mrs Das,9856121147,priya388@school.edu,Noida,78,77,91,93,89,69,83,77,67,646,Excellent
+390,490,ADM0390,Pooja,Joshi,Female,2009-11-12,10,C,Mr Joshi,Mrs Joshi,9899090542,pooja389@school.edu,Delhi,83,81,49,56,50,47,71,84,88,526,Good
+391,491,ADM0391,Arjun,Yadav,Male,2008-02-03,9,D,Mr Yadav,Mrs Yadav,9838208233,arjun390@school.edu,Delhi,97,58,46,100,94,82,85,47,83,595,Excellent
+392,492,ADM0392,Kiran,Singh,Female,2008-09-12,11,C,Mr Singh,Mrs Singh,9038288794,kiran391@school.edu,Kanpur,88,50,60,97,87,59,79,75,66,573,Excellent
+393,493,ADM0393,Nikhil,Sharma,Male,2009-06-21,9,B,Mr Sharma,Mrs Sharma,9401856820,nikhil392@school.edu,Indore,99,53,62,93,64,95,87,57,69,580,Excellent
+394,494,ADM0394,Rahul,Kumar,Male,2008-04-11,9,A,Mr Kumar,Mrs Kumar,9258122457,rahul393@school.edu,Lucknow,92,97,79,54,99,81,77,100,51,638,Good
+395,495,ADM0395,Sahil,Gupta,Male,2009-11-15,11,D,Mr Gupta,Mrs Gupta,9422320472,sahil394@school.edu,Lucknow,100,77,56,81,50,88,48,70,87,557,Very Good
+396,496,ADM0396,Isha,Yadav,Female,2009-01-13,10,C,Mr Yadav,Mrs Yadav,9047702506,isha395@school.edu,Jaipur,80,50,89,100,61,94,95,69,47,605,Very Good
+397,497,ADM0397,Kiran,Joshi,Female,2008-01-14,10,B,Mr Joshi,Mrs Joshi,9831659800,kiran396@school.edu,Lucknow,85,68,76,48,71,69,48,96,75,551,Good
+398,498,ADM0398,Kiran,Pandey,Female,2008-12-09,9,A,Mr Pandey,Mrs Pandey,9455441877,kiran397@school.edu,Indore,78,83,61,87,46,55,71,97,54,554,Good
+399,499,ADM0399,Sahil,Kumar,Male,2009-11-23,10,C,Mr Kumar,Mrs Kumar,9300802631,sahil398@school.edu,Noida,84,97,55,67,97,57,51,72,45,541,Excellent
+400,500,ADM0400,Rahul,Joshi,Male,2008-02-22,12,C,Mr Joshi,Mrs Joshi,9561913860,rahul399@school.edu,Indore,77,81,99,47,81,69,50,79,74,580,Satisfactory
+401,501,ADM0401,Nikhil,Singh,Male,2009-09-14,12,C,Mr Singh,Mrs Singh,9476460445,nikhil400@school.edu,Noida,81,100,45,57,79,96,65,62,65,569,Very Good
+402,502,ADM0402,Aryan,Patel,Male,2008-08-15,10,C,Mr Patel,Mrs Patel,9989578953,aryan401@school.edu,Lucknow,94,72,73,75,70,81,75,86,66,598,Good
+403,503,ADM0403,Kiran,Sharma,Female,2008-07-07,9,C,Mr Sharma,Mrs Sharma,9853903557,kiran402@school.edu,Noida,82,57,89,83,94,86,51,82,71,613,Very Good
+404,504,ADM0404,Ananya,Joshi,Female,2008-01-11,12,C,Mr Joshi,Mrs Joshi,9768982736,ananya403@school.edu,Indore,89,74,89,58,63,55,78,65,87,569,Very Good
+405,505,ADM0405,Vikas,Gupta,Male,2008-03-14,11,C,Mr Gupta,Mrs Gupta,9935445756,vikas404@school.edu,Agra,89,94,69,51,66,97,59,62,68,566,Excellent
+406,506,ADM0406,Arjun,Sharma,Male,2008-05-17,9,C,Mr Sharma,Mrs Sharma,9184521780,arjun405@school.edu,Delhi,77,72,48,46,88,78,77,92,82,583,Very Good
+407,507,ADM0407,Aryan,Gupta,Male,2009-03-25,9,C,Mr Gupta,Mrs Gupta,9125271272,aryan406@school.edu,Agra,96,95,47,65,95,67,93,59,64,585,Good
+408,508,ADM0408,Isha,Yadav,Female,2009-08-17,12,B,Mr Yadav,Mrs Yadav,9163165378,isha407@school.edu,Indore,79,71,84,83,54,100,45,90,52,579,Very Good
+409,509,ADM0409,Rohan,Singh,Male,2008-03-22,9,C,Mr Singh,Mrs Singh,9771592224,rohan408@school.edu,Lucknow,89,92,52,93,81,60,46,60,46,530,Very Good
+410,510,ADM0410,Priya,Yadav,Female,2008-06-25,10,C,Mr Yadav,Mrs Yadav,9374704101,priya409@school.edu,Agra,88,84,69,67,98,69,50,77,58,572,Satisfactory
+411,511,ADM0411,Neha,Kumar,Female,2008-02-09,11,A,Mr Kumar,Mrs Kumar,9315209219,neha410@school.edu,Indore,78,62,54,84,72,96,45,58,74,545,Satisfactory
+412,512,ADM0412,Aryan,Pandey,Male,2008-10-21,10,A,Mr Pandey,Mrs Pandey,9710380903,aryan411@school.edu,Kanpur,77,62,60,86,78,86,47,91,58,568,Good
+413,513,ADM0413,Arjun,Yadav,Male,2009-08-31,9,D,Mr Yadav,Mrs Yadav,9883122811,arjun412@school.edu,Kanpur,99,48,82,58,56,70,65,58,51,488,Good
+414,514,ADM0414,Kiran,Das,Female,2008-11-04,9,B,Mr Das,Mrs Das,9773184256,kiran413@school.edu,Jaipur,77,96,45,67,98,67,64,79,96,612,Excellent
+415,515,ADM0415,Rohan,Kumar,Male,2009-06-16,10,A,Mr Kumar,Mrs Kumar,9163647968,rohan414@school.edu,Kanpur,90,87,66,82,47,97,87,56,97,619,Satisfactory
+416,516,ADM0416,Arjun,Singh,Male,2009-07-04,11,C,Mr Singh,Mrs Singh,9287542743,arjun415@school.edu,Agra,92,89,54,62,93,80,93,56,73,600,Satisfactory
+417,517,ADM0417,Rohan,Sharma,Male,2008-06-09,9,D,Mr Sharma,Mrs Sharma,9626930598,rohan416@school.edu,Noida,94,47,56,53,72,82,56,84,67,517,Satisfactory
+418,518,ADM0418,Neha,Singh,Female,2009-09-13,10,B,Mr Singh,Mrs Singh,9971475870,neha417@school.edu,Delhi,90,67,61,82,83,77,94,87,79,630,Very Good
+419,519,ADM0419,Kiran,Sharma,Female,2009-01-08,11,A,Mr Sharma,Mrs Sharma,9827824070,kiran418@school.edu,Indore,90,52,73,96,47,57,84,85,92,586,Good
+420,520,ADM0420,Aman,Gupta,Male,2009-04-13,9,B,Mr Gupta,Mrs Gupta,9138759141,aman419@school.edu,Agra,88,74,96,46,58,77,63,73,85,572,Very Good
+421,521,ADM0421,Vikas,Yadav,Male,2008-06-21,10,A,Mr Yadav,Mrs Yadav,9316929395,vikas420@school.edu,Bhopal,99,65,56,93,73,83,94,56,55,575,Excellent
+422,522,ADM0422,Arjun,Pandey,Male,2009-02-23,10,A,Mr Pandey,Mrs Pandey,9635769816,arjun421@school.edu,Indore,95,58,82,86,79,75,45,87,53,565,Excellent
+423,523,ADM0423,Sneha,Verma,Female,2008-10-28,11,C,Mr Verma,Mrs Verma,9601230445,sneha422@school.edu,Delhi,91,89,86,78,76,96,84,51,90,650,Excellent
+424,524,ADM0424,Sneha,Das,Female,2008-06-22,10,B,Mr Das,Mrs Das,9524606163,sneha423@school.edu,Noida,93,51,78,87,79,78,95,91,57,616,Good
+425,525,ADM0425,Rohan,Joshi,Male,2009-08-06,10,C,Mr Joshi,Mrs Joshi,9496274893,rohan424@school.edu,Kanpur,100,72,87,83,60,73,100,90,54,619,Satisfactory
+426,526,ADM0426,Aryan,Gupta,Male,2008-03-12,10,A,Mr Gupta,Mrs Gupta,9165746853,aryan425@school.edu,Agra,86,97,46,93,64,68,91,83,62,604,Very Good
+427,527,ADM0427,Neha,Yadav,Female,2009-05-23,10,C,Mr Yadav,Mrs Yadav,9217011093,neha426@school.edu,Jaipur,77,97,74,88,92,78,82,69,61,641,Satisfactory
+428,528,ADM0428,Ananya,Yadav,Female,2009-09-08,12,C,Mr Yadav,Mrs Yadav,9887832606,ananya427@school.edu,Lucknow,80,57,86,100,99,91,96,86,96,711,Satisfactory
+429,529,ADM0429,Aryan,Verma,Male,2009-06-03,10,C,Mr Verma,Mrs Verma,9852998302,aryan428@school.edu,Indore,95,85,64,81,90,80,86,90,69,645,Excellent
+430,530,ADM0430,Aryan,Joshi,Male,2008-11-27,12,A,Mr Joshi,Mrs Joshi,9967819217,aryan429@school.edu,Delhi,100,51,86,77,83,69,64,46,68,544,Good
+431,531,ADM0431,Vikas,Yadav,Male,2008-11-05,9,A,Mr Yadav,Mrs Yadav,9478038071,vikas430@school.edu,Agra,81,46,86,95,78,77,56,63,78,579,Very Good
+432,532,ADM0432,Neha,Patel,Female,2008-12-09,12,B,Mr Patel,Mrs Patel,9743535889,neha431@school.edu,Indore,97,82,95,74,58,78,62,62,74,585,Good
+433,533,ADM0433,Rahul,Patel,Male,2008-09-27,9,A,Mr Patel,Mrs Patel,9593993399,rahul432@school.edu,Delhi,87,88,54,75,72,67,85,75,82,598,Good
+434,534,ADM0434,Rahul,Singh,Male,2008-02-03,9,C,Mr Singh,Mrs Singh,9225925782,rahul433@school.edu,Delhi,79,58,89,98,70,74,78,90,77,634,Good
+435,535,ADM0435,Pooja,Patel,Female,2009-07-15,10,D,Mr Patel,Mrs Patel,9745509102,pooja434@school.edu,Agra,91,79,67,78,58,50,46,75,82,535,Excellent
+436,536,ADM0436,Rahul,Das,Male,2009-07-24,9,B,Mr Das,Mrs Das,9579953427,rahul435@school.edu,Delhi,89,65,47,50,75,82,59,67,49,494,Good
+437,537,ADM0437,Aryan,Das,Male,2009-04-06,12,A,Mr Das,Mrs Das,9397303399,aryan436@school.edu,Noida,86,94,78,55,91,55,51,83,52,559,Satisfactory
+438,538,ADM0438,Pooja,Kumar,Female,2008-05-20,10,A,Mr Kumar,Mrs Kumar,9870688615,pooja437@school.edu,Noida,82,52,88,64,82,66,100,76,67,595,Satisfactory
+439,539,ADM0439,Ananya,Das,Female,2009-05-25,11,B,Mr Das,Mrs Das,9930344113,ananya438@school.edu,Kanpur,81,51,84,73,80,52,65,45,58,508,Very Good
+440,540,ADM0440,Isha,Singh,Female,2009-05-28,12,B,Mr Singh,Mrs Singh,9273969908,isha439@school.edu,Indore,90,77,81,99,64,83,57,91,74,626,Excellent
+441,541,ADM0441,Meera,Gupta,Female,2009-12-21,11,D,Mr Gupta,Mrs Gupta,9204541370,meera440@school.edu,Agra,80,61,53,72,74,100,88,77,79,604,Satisfactory
+442,542,ADM0442,Rahul,Pandey,Male,2008-10-17,9,C,Mr Pandey,Mrs Pandey,9398866057,rahul441@school.edu,Noida,100,83,62,96,69,75,62,92,74,613,Excellent
+443,543,ADM0443,Neha,Yadav,Female,2008-04-12,11,C,Mr Yadav,Mrs Yadav,9191876752,neha442@school.edu,Kanpur,81,58,61,83,96,100,83,68,99,648,Good
+444,544,ADM0444,Pooja,Pandey,Female,2008-01-19,12,A,Mr Pandey,Mrs Pandey,9179974172,pooja443@school.edu,Agra,98,52,95,69,62,55,60,92,68,553,Satisfactory
+445,545,ADM0445,Neha,Patel,Female,2009-03-25,9,C,Mr Patel,Mrs Patel,9738010203,neha444@school.edu,Delhi,98,74,98,69,92,99,60,69,49,610,Excellent
+446,546,ADM0446,Sahil,Sharma,Male,2009-11-30,11,C,Mr Sharma,Mrs Sharma,9542570442,sahil445@school.edu,Lucknow,90,83,48,90,48,90,56,91,88,594,Very Good
+447,547,ADM0447,Isha,Das,Female,2008-02-20,9,B,Mr Das,Mrs Das,9456129349,isha446@school.edu,Lucknow,87,84,84,64,96,94,59,57,82,620,Excellent
+448,548,ADM0448,Aryan,Kumar,Male,2009-02-09,10,C,Mr Kumar,Mrs Kumar,9501846534,aryan447@school.edu,Kanpur,82,70,73,73,60,84,89,68,98,615,Excellent
+449,549,ADM0449,Neha,Gupta,Female,2008-09-26,10,D,Mr Gupta,Mrs Gupta,9582293294,neha448@school.edu,Agra,76,71,64,55,86,61,89,64,91,581,Good
+450,550,ADM0450,Ananya,Joshi,Female,2008-04-28,11,A,Mr Joshi,Mrs Joshi,9438897269,ananya449@school.edu,Delhi,84,60,48,87,60,67,63,60,62,507,Excellent
+451,551,ADM0451,Nikhil,Verma,Male,2009-03-18,11,A,Mr Verma,Mrs Verma,9706063854,nikhil450@school.edu,Agra,89,57,100,79,85,54,79,93,63,610,Satisfactory
+452,552,ADM0452,Rohan,Kumar,Male,2008-02-08,11,B,Mr Kumar,Mrs Kumar,9461213106,rohan451@school.edu,Delhi,88,95,71,76,60,88,46,78,99,613,Very Good
+453,553,ADM0453,Sahil,Yadav,Male,2008-11-01,11,A,Mr Yadav,Mrs Yadav,9670914846,sahil452@school.edu,Indore,91,99,66,64,53,89,66,97,79,613,Excellent
+454,554,ADM0454,Kiran,Singh,Female,2009-03-15,12,A,Mr Singh,Mrs Singh,9415259312,kiran453@school.edu,Delhi,80,90,67,65,83,62,83,72,90,612,Very Good
+455,555,ADM0455,Kiran,Sharma,Female,2008-05-21,12,B,Mr Sharma,Mrs Sharma,9367513213,kiran454@school.edu,Lucknow,77,70,64,78,92,68,57,45,98,572,Good
+456,556,ADM0456,Sneha,Gupta,Female,2009-12-15,11,D,Mr Gupta,Mrs Gupta,9876933139,sneha455@school.edu,Kanpur,96,48,97,93,50,56,53,89,81,567,Satisfactory
+457,557,ADM0457,Neha,Joshi,Female,2009-12-09,9,B,Mr Joshi,Mrs Joshi,9084452708,neha456@school.edu,Noida,79,93,77,89,51,66,52,94,81,603,Very Good
+458,558,ADM0458,Nikhil,Patel,Male,2008-03-11,9,C,Mr Patel,Mrs Patel,9638187758,nikhil457@school.edu,Delhi,79,79,50,51,45,100,63,57,86,531,Excellent
+459,559,ADM0459,Vikas,Singh,Male,2009-11-29,9,D,Mr Singh,Mrs Singh,9877547944,vikas458@school.edu,Agra,86,77,50,61,62,64,85,46,82,527,Good
+460,560,ADM0460,Ananya,Kumar,Female,2009-09-21,11,C,Mr Kumar,Mrs Kumar,9354294839,ananya459@school.edu,Jaipur,80,57,85,59,68,94,80,56,86,585,Satisfactory
+461,561,ADM0461,Sahil,Kumar,Male,2009-01-09,11,D,Mr Kumar,Mrs Kumar,9494052324,sahil460@school.edu,Kanpur,92,63,46,88,96,95,98,85,57,628,Satisfactory
+462,562,ADM0462,Aman,Das,Male,2008-12-23,10,C,Mr Das,Mrs Das,9499827280,aman461@school.edu,Kanpur,98,88,94,61,65,100,56,82,53,599,Good
+463,563,ADM0463,Neha,Sharma,Female,2008-07-18,12,C,Mr Sharma,Mrs Sharma,9981915610,neha462@school.edu,Lucknow,81,92,68,77,92,83,69,55,89,625,Satisfactory
+464,564,ADM0464,Priya,Singh,Female,2008-05-07,11,B,Mr Singh,Mrs Singh,9864572554,priya463@school.edu,Bhopal,82,76,100,61,93,88,47,61,66,592,Very Good
+465,565,ADM0465,Meera,Pandey,Female,2009-10-07,11,D,Mr Pandey,Mrs Pandey,9336882599,meera464@school.edu,Agra,100,69,89,97,75,89,50,47,93,609,Good
+466,566,ADM0466,Arjun,Sharma,Male,2009-11-20,9,B,Mr Sharma,Mrs Sharma,9820680746,arjun465@school.edu,Indore,75,74,80,95,72,59,93,68,68,609,Very Good
+467,567,ADM0467,Nikhil,Pandey,Male,2008-07-18,10,A,Mr Pandey,Mrs Pandey,9837026896,nikhil466@school.edu,Agra,76,72,60,62,57,83,72,52,77,535,Satisfactory
+468,568,ADM0468,Priya,Verma,Female,2008-11-11,11,D,Mr Verma,Mrs Verma,9453895668,priya467@school.edu,Delhi,80,95,84,70,90,69,81,98,74,661,Very Good
+469,569,ADM0469,Ananya,Gupta,Female,2008-11-19,9,B,Mr Gupta,Mrs Gupta,9844224387,ananya468@school.edu,Indore,99,64,98,79,59,94,51,78,80,603,Satisfactory
+470,570,ADM0470,Isha,Gupta,Female,2008-10-28,12,A,Mr Gupta,Mrs Gupta,9675128368,isha469@school.edu,Delhi,87,57,86,64,87,83,92,55,93,617,Good
+471,571,ADM0471,Rahul,Gupta,Male,2009-07-10,9,C,Mr Gupta,Mrs Gupta,9340523278,rahul470@school.edu,Jaipur,78,66,53,97,94,92,86,95,99,682,Satisfactory
+472,572,ADM0472,Rahul,Das,Male,2008-07-12,10,B,Mr Das,Mrs Das,9495915542,rahul471@school.edu,Jaipur,95,53,90,68,55,55,83,47,96,547,Very Good
+473,573,ADM0473,Isha,Sharma,Female,2008-01-15,10,A,Mr Sharma,Mrs Sharma,9760254681,isha472@school.edu,Kanpur,98,68,47,97,79,94,53,57,88,583,Very Good
+474,574,ADM0474,Aman,Sharma,Male,2008-05-21,12,A,Mr Sharma,Mrs Sharma,9011870799,aman473@school.edu,Jaipur,99,47,59,68,85,81,83,73,76,572,Good
+475,575,ADM0475,Sahil,Joshi,Male,2009-06-26,12,A,Mr Joshi,Mrs Joshi,9885537728,sahil474@school.edu,Noida,83,64,55,75,67,80,100,70,74,585,Excellent
+476,576,ADM0476,Aman,Verma,Male,2009-10-22,9,D,Mr Verma,Mrs Verma,9243851219,aman475@school.edu,Jaipur,92,84,97,46,80,72,98,88,59,624,Very Good
+477,577,ADM0477,Meera,Sharma,Female,2008-01-22,12,B,Mr Sharma,Mrs Sharma,9030375924,meera476@school.edu,Noida,82,95,89,54,95,48,91,84,51,607,Satisfactory
+478,578,ADM0478,Sahil,Patel,Male,2008-02-19,10,A,Mr Patel,Mrs Patel,9015136140,sahil477@school.edu,Delhi,87,74,60,69,50,76,59,99,70,557,Excellent
+479,579,ADM0479,Rohan,Pandey,Male,2008-06-08,12,B,Mr Pandey,Mrs Pandey,9274361016,rohan478@school.edu,Bhopal,75,76,50,79,78,85,57,89,61,575,Good
+480,580,ADM0480,Aryan,Joshi,Male,2009-11-18,10,A,Mr Joshi,Mrs Joshi,9543073491,aryan479@school.edu,Kanpur,81,66,81,80,86,98,79,90,48,628,Good
+481,581,ADM0481,Aryan,Sharma,Male,2009-05-06,10,A,Mr Sharma,Mrs Sharma,9752392693,aryan480@school.edu,Delhi,89,92,57,76,90,93,73,81,58,620,Good
+482,582,ADM0482,Aman,Kumar,Male,2009-08-23,9,B,Mr Kumar,Mrs Kumar,9621929949,aman481@school.edu,Kanpur,99,71,79,46,93,75,59,45,45,513,Excellent
+483,583,ADM0483,Isha,Das,Female,2008-03-02,11,B,Mr Das,Mrs Das,9216535720,isha482@school.edu,Kanpur,99,77,47,57,70,78,91,78,81,579,Satisfactory
+484,584,ADM0484,Isha,Sharma,Female,2009-06-10,11,A,Mr Sharma,Mrs Sharma,9280102626,isha483@school.edu,Delhi,98,89,54,100,63,82,59,69,47,563,Excellent
+485,585,ADM0485,Sahil,Das,Male,2009-10-08,12,A,Mr Das,Mrs Das,9307198363,sahil484@school.edu,Indore,84,59,89,87,59,88,63,69,75,589,Very Good
+486,586,ADM0486,Sahil,Kumar,Male,2008-09-10,12,C,Mr Kumar,Mrs Kumar,9029868876,sahil485@school.edu,Jaipur,82,87,80,89,86,64,82,85,100,673,Excellent
+487,587,ADM0487,Aman,Patel,Male,2009-10-07,12,B,Mr Patel,Mrs Patel,9983569938,aman486@school.edu,Bhopal,91,63,61,94,50,85,72,82,58,565,Good
+488,588,ADM0488,Isha,Singh,Female,2008-07-05,9,D,Mr Singh,Mrs Singh,9118625514,isha487@school.edu,Agra,77,74,88,57,48,71,69,78,74,559,Satisfactory
+489,589,ADM0489,Aman,Singh,Male,2008-12-03,10,B,Mr Singh,Mrs Singh,9155099394,aman488@school.edu,Agra,86,55,82,91,72,80,48,69,71,568,Satisfactory
+490,590,ADM0490,Rahul,Pandey,Male,2008-12-30,10,A,Mr Pandey,Mrs Pandey,9035721652,rahul489@school.edu,Bhopal,93,89,77,63,76,73,96,81,80,635,Excellent
+491,591,ADM0491,Priya,Patel,Female,2009-02-06,12,A,Mr Patel,Mrs Patel,9919933030,priya490@school.edu,Jaipur,89,51,55,76,80,59,63,52,66,502,Satisfactory
+492,592,ADM0492,Rahul,Verma,Male,2009-02-28,11,A,Mr Verma,Mrs Verma,9729635839,rahul491@school.edu,Jaipur,92,58,97,67,55,71,52,91,68,559,Excellent
+493,593,ADM0493,Rahul,Gupta,Male,2009-09-21,12,A,Mr Gupta,Mrs Gupta,9716068571,rahul492@school.edu,Bhopal,86,45,74,81,89,58,93,59,51,550,Good
+494,594,ADM0494,Pooja,Joshi,Female,2008-09-25,10,C,Mr Joshi,Mrs Joshi,9345004819,pooja493@school.edu,Jaipur,81,57,91,56,49,79,75,48,53,508,Excellent
+495,595,ADM0495,Neha,Patel,Female,2009-11-11,9,A,Mr Patel,Mrs Patel,9591232033,neha494@school.edu,Delhi,77,99,95,63,65,97,92,67,69,647,Good
+496,596,ADM0496,Sneha,Singh,Female,2009-07-27,9,D,Mr Singh,Mrs Singh,9624372792,sneha495@school.edu,Agra,78,100,48,51,78,73,62,65,91,568,Satisfactory
+497,597,ADM0497,Rahul,Pandey,Male,2009-04-01,9,D,Mr Pandey,Mrs Pandey,9967352466,rahul496@school.edu,Lucknow,91,99,63,64,64,54,65,57,66,532,Good
+498,598,ADM0498,Nikhil,Pandey,Male,2008-01-23,9,B,Mr Pandey,Mrs Pandey,9679034333,nikhil497@school.edu,Kanpur,80,81,63,91,82,67,48,85,55,572,Good
+499,599,ADM0499,Pooja,Das,Female,2008-08-05,9,D,Mr Das,Mrs Das,9479047545,pooja498@school.edu,Lucknow,81,72,93,46,96,94,66,75,77,619,Very Good
+500,600,ADM0500,Rohan,Das,Male,2009-03-12,12,B,Mr Das,Mrs Das,9797426813,rohan499@school.edu,Lucknow,99,78,90,74,96,91,56,75,67,627,Satisfactory
+501,601,ADM0501,Priya,Patel,Female,2009-01-07,12,A,Mr Patel,Mrs Patel,9263455055,priya500@school.edu,Lucknow,94,86,87,45,96,46,72,57,85,574,Satisfactory
+502,602,ADM0502,Isha,Joshi,Female,2008-02-15,12,D,Mr Joshi,Mrs Joshi,9526220917,isha501@school.edu,Agra,91,56,46,57,76,47,66,59,47,454,Very Good
+503,603,ADM0503,Vikas,Das,Male,2009-10-15,10,B,Mr Das,Mrs Das,9774814806,vikas502@school.edu,Noida,87,55,100,88,48,87,85,71,54,588,Very Good
+504,604,ADM0504,Rohan,Yadav,Male,2008-11-27,11,C,Mr Yadav,Mrs Yadav,9337728122,rohan503@school.edu,Jaipur,87,46,76,94,94,57,49,83,70,569,Very Good
+505,605,ADM0505,Kiran,Gupta,Female,2009-07-04,11,B,Mr Gupta,Mrs Gupta,9626853135,kiran504@school.edu,Kanpur,97,63,57,68,85,45,74,76,58,526,Good
+506,606,ADM0506,Rahul,Gupta,Male,2008-04-02,12,C,Mr Gupta,Mrs Gupta,9244965717,rahul505@school.edu,Bhopal,95,89,45,98,62,69,67,53,81,564,Very Good
+507,607,ADM0507,Arjun,Gupta,Male,2008-03-13,9,C,Mr Gupta,Mrs Gupta,9723047460,arjun506@school.edu,Noida,84,64,60,84,66,47,55,46,81,503,Very Good
+508,608,ADM0508,Ananya,Gupta,Female,2008-10-31,9,D,Mr Gupta,Mrs Gupta,9425008138,ananya507@school.edu,Delhi,96,84,100,64,67,45,87,51,98,596,Good
+509,609,ADM0509,Pooja,Das,Female,2008-05-05,9,C,Mr Das,Mrs Das,9048481128,pooja508@school.edu,Agra,97,71,63,66,55,71,53,83,96,558,Satisfactory
+510,610,ADM0510,Arjun,Das,Male,2008-07-05,9,A,Mr Das,Mrs Das,9591520728,arjun509@school.edu,Lucknow,79,86,72,72,56,74,69,93,63,585,Excellent
+511,611,ADM0511,Nikhil,Verma,Male,2009-04-16,9,A,Mr Verma,Mrs Verma,9210634997,nikhil510@school.edu,Lucknow,88,74,97,50,83,82,81,67,65,599,Satisfactory
+512,612,ADM0512,Sahil,Verma,Male,2008-05-31,12,C,Mr Verma,Mrs Verma,9678640462,sahil511@school.edu,Noida,97,97,61,52,86,89,64,45,61,555,Good
+513,613,ADM0513,Sahil,Joshi,Male,2008-12-18,10,C,Mr Joshi,Mrs Joshi,9167878134,sahil512@school.edu,Agra,80,85,72,89,94,75,85,60,98,658,Good
+514,614,ADM0514,Rahul,Joshi,Male,2009-04-27,10,A,Mr Joshi,Mrs Joshi,9778361638,rahul513@school.edu,Kanpur,91,71,61,79,87,99,84,100,66,647,Good
+515,615,ADM0515,Priya,Das,Female,2008-03-13,9,C,Mr Das,Mrs Das,9707405456,priya514@school.edu,Delhi,84,72,53,49,91,49,49,73,96,532,Very Good
+516,616,ADM0516,Vikas,Gupta,Male,2008-01-03,11,D,Mr Gupta,Mrs Gupta,9803767050,vikas515@school.edu,Kanpur,79,54,50,97,68,94,62,76,94,595,Satisfactory
+517,617,ADM0517,Sneha,Sharma,Female,2008-03-22,12,B,Mr Sharma,Mrs Sharma,9199520973,sneha516@school.edu,Kanpur,99,74,84,66,94,63,91,49,50,571,Very Good
+518,618,ADM0518,Arjun,Verma,Male,2009-02-22,11,C,Mr Verma,Mrs Verma,9692273512,arjun517@school.edu,Lucknow,80,46,57,69,51,63,93,65,63,507,Very Good
+519,619,ADM0519,Isha,Joshi,Female,2009-10-13,9,A,Mr Joshi,Mrs Joshi,9782308153,isha518@school.edu,Indore,84,89,52,78,97,54,67,67,69,573,Good
+520,620,ADM0520,Rahul,Patel,Male,2009-08-06,12,D,Mr Patel,Mrs Patel,9934675571,rahul519@school.edu,Kanpur,85,53,95,96,70,70,57,53,97,591,Good
+521,621,ADM0521,Rahul,Joshi,Male,2009-04-07,12,C,Mr Joshi,Mrs Joshi,9798649141,rahul520@school.edu,Lucknow,96,67,82,75,74,93,77,77,47,592,Satisfactory
+522,622,ADM0522,Arjun,Yadav,Male,2009-08-14,10,C,Mr Yadav,Mrs Yadav,9317732558,arjun521@school.edu,Jaipur,99,50,94,69,87,57,99,65,63,584,Excellent
+523,623,ADM0523,Nikhil,Verma,Male,2008-04-13,9,B,Mr Verma,Mrs Verma,9384328429,nikhil522@school.edu,Jaipur,86,69,87,98,93,57,45,87,93,629,Good
+524,624,ADM0524,Aryan,Gupta,Male,2009-05-10,11,B,Mr Gupta,Mrs Gupta,9745412459,aryan523@school.edu,Agra,78,51,86,89,50,95,95,90,53,609,Very Good
+525,625,ADM0525,Arjun,Verma,Male,2009-04-06,11,A,Mr Verma,Mrs Verma,9882682773,arjun524@school.edu,Noida,78,63,56,89,68,46,80,70,92,564,Very Good
+526,626,ADM0526,Rohan,Joshi,Male,2008-02-16,11,B,Mr Joshi,Mrs Joshi,9095558196,rohan525@school.edu,Indore,96,74,57,81,88,49,87,99,56,591,Good
+527,627,ADM0527,Priya,Yadav,Female,2009-06-27,12,C,Mr Yadav,Mrs Yadav,9757342772,priya526@school.edu,Lucknow,99,70,53,87,87,52,88,69,78,584,Satisfactory
+528,628,ADM0528,Kiran,Kumar,Female,2009-05-10,9,D,Mr Kumar,Mrs Kumar,9864639691,kiran527@school.edu,Noida,77,60,93,64,63,84,92,49,54,559,Satisfactory
+529,629,ADM0529,Pooja,Joshi,Female,2009-06-05,11,D,Mr Joshi,Mrs Joshi,9723188970,pooja528@school.edu,Noida,96,65,71,49,71,79,66,95,80,576,Excellent
+530,630,ADM0530,Arjun,Singh,Male,2009-08-11,11,D,Mr Singh,Mrs Singh,9951786693,arjun529@school.edu,Kanpur,80,45,97,46,78,85,92,85,68,596,Excellent
+531,631,ADM0531,Rahul,Kumar,Male,2008-10-08,11,D,Mr Kumar,Mrs Kumar,9035139063,rahul530@school.edu,Kanpur,76,88,62,51,88,58,50,97,84,578,Good
+532,632,ADM0532,Pooja,Patel,Female,2008-02-08,12,A,Mr Patel,Mrs Patel,9193940881,pooja531@school.edu,Bhopal,87,59,46,90,75,93,98,88,97,646,Very Good
+533,633,ADM0533,Priya,Kumar,Female,2008-09-06,12,B,Mr Kumar,Mrs Kumar,9726474389,priya532@school.edu,Kanpur,92,68,63,82,88,53,74,98,86,612,Good
+534,634,ADM0534,Arjun,Pandey,Male,2009-01-10,9,A,Mr Pandey,Mrs Pandey,9145189216,arjun533@school.edu,Agra,81,91,90,93,67,71,59,90,71,632,Very Good
+535,635,ADM0535,Ananya,Patel,Female,2008-07-14,11,B,Mr Patel,Mrs Patel,9751240281,ananya534@school.edu,Noida,91,68,81,60,81,90,76,78,80,614,Very Good
+536,636,ADM0536,Sahil,Das,Male,2008-07-04,12,A,Mr Das,Mrs Das,9296355050,sahil535@school.edu,Indore,92,84,66,77,72,81,76,100,60,616,Excellent
+537,637,ADM0537,Isha,Joshi,Female,2008-02-13,12,D,Mr Joshi,Mrs Joshi,9670358275,isha536@school.edu,Lucknow,100,54,63,48,61,88,47,66,66,493,Very Good
+538,638,ADM0538,Meera,Kumar,Female,2009-10-08,9,A,Mr Kumar,Mrs Kumar,9455470783,meera537@school.edu,Jaipur,97,67,81,69,52,91,67,75,63,565,Satisfactory
+539,639,ADM0539,Priya,Das,Female,2009-11-08,10,A,Mr Das,Mrs Das,9413509029,priya538@school.edu,Lucknow,100,48,72,85,95,50,91,99,68,608,Excellent
+540,640,ADM0540,Sneha,Yadav,Female,2009-07-08,9,D,Mr Yadav,Mrs Yadav,9987410408,sneha539@school.edu,Jaipur,96,97,54,70,48,56,76,98,49,548,Satisfactory
+541,641,ADM0541,Kiran,Joshi,Female,2009-03-13,10,A,Mr Joshi,Mrs Joshi,9570324468,kiran540@school.edu,Kanpur,96,59,86,55,71,62,79,86,87,585,Satisfactory
+542,642,ADM0542,Pooja,Sharma,Female,2009-05-13,9,D,Mr Sharma,Mrs Sharma,9375455218,pooja541@school.edu,Jaipur,96,83,76,45,99,88,46,73,52,562,Excellent
+543,643,ADM0543,Aryan,Yadav,Male,2008-04-14,12,A,Mr Yadav,Mrs Yadav,9651013229,aryan542@school.edu,Noida,85,84,80,70,100,87,63,85,93,662,Good
+544,644,ADM0544,Nikhil,Joshi,Male,2008-05-14,11,A,Mr Joshi,Mrs Joshi,9715214629,nikhil543@school.edu,Lucknow,82,95,94,78,90,95,76,52,64,644,Very Good
+545,645,ADM0545,Neha,Das,Female,2008-09-08,10,C,Mr Das,Mrs Das,9278884319,neha544@school.edu,Indore,80,62,93,46,48,100,48,99,81,577,Good
+546,646,ADM0546,Rahul,Pandey,Male,2009-07-19,10,A,Mr Pandey,Mrs Pandey,9530100682,rahul545@school.edu,Bhopal,81,46,90,56,99,82,59,96,84,612,Very Good
+547,647,ADM0547,Sneha,Joshi,Female,2009-12-31,9,D,Mr Joshi,Mrs Joshi,9322253898,sneha546@school.edu,Agra,97,66,71,96,58,73,71,71,87,593,Satisfactory
+548,648,ADM0548,Aman,Yadav,Male,2008-08-20,11,B,Mr Yadav,Mrs Yadav,9633920716,aman547@school.edu,Kanpur,82,58,65,100,92,58,67,49,79,568,Excellent
+549,649,ADM0549,Pooja,Gupta,Female,2009-02-27,9,B,Mr Gupta,Mrs Gupta,9252134167,pooja548@school.edu,Jaipur,97,62,89,52,88,82,97,55,68,593,Excellent
+550,650,ADM0550,Arjun,Verma,Male,2009-02-02,9,B,Mr Verma,Mrs Verma,9524985526,arjun549@school.edu,Noida,81,72,47,79,87,50,69,62,85,551,Satisfactory
+551,651,ADM0551,Rahul,Pandey,Male,2009-10-20,10,B,Mr Pandey,Mrs Pandey,9227748198,rahul550@school.edu,Agra,93,72,98,82,73,78,59,64,47,573,Satisfactory
+552,652,ADM0552,Arjun,Joshi,Male,2008-06-17,11,B,Mr Joshi,Mrs Joshi,9138515331,arjun551@school.edu,Bhopal,92,77,97,78,50,83,46,64,52,547,Excellent
+553,653,ADM0553,Meera,Singh,Female,2009-06-11,9,C,Mr Singh,Mrs Singh,9292033046,meera552@school.edu,Lucknow,94,67,53,96,83,59,79,83,45,565,Excellent
+554,654,ADM0554,Vikas,Sharma,Male,2009-04-13,11,B,Mr Sharma,Mrs Sharma,9255388854,vikas553@school.edu,Noida,75,76,65,71,94,50,94,52,79,581,Very Good
+555,655,ADM0555,Rahul,Sharma,Male,2008-02-26,9,D,Mr Sharma,Mrs Sharma,9099000584,rahul554@school.edu,Kanpur,99,84,97,73,61,93,72,91,77,648,Good
+556,656,ADM0556,Nikhil,Verma,Male,2008-02-08,11,C,Mr Verma,Mrs Verma,9371311930,nikhil555@school.edu,Jaipur,80,91,87,52,47,60,92,58,86,573,Excellent
+557,657,ADM0557,Rohan,Singh,Male,2009-06-06,12,C,Mr Singh,Mrs Singh,9355441031,rohan556@school.edu,Bhopal,97,56,47,76,98,65,45,62,50,499,Very Good
+558,658,ADM0558,Priya,Das,Female,2008-02-19,9,B,Mr Das,Mrs Das,9640316262,priya557@school.edu,Agra,100,73,89,46,61,93,66,56,87,571,Excellent
+559,659,ADM0559,Aman,Singh,Male,2009-06-20,11,D,Mr Singh,Mrs Singh,9500143719,aman558@school.edu,Kanpur,80,66,68,92,73,61,83,93,55,591,Good
+560,660,ADM0560,Aryan,Yadav,Male,2009-12-15,10,D,Mr Yadav,Mrs Yadav,9479448001,aryan559@school.edu,Delhi,99,96,48,62,67,59,83,64,53,532,Satisfactory
+561,661,ADM0561,Priya,Yadav,Female,2009-01-05,11,B,Mr Yadav,Mrs Yadav,9418709281,priya560@school.edu,Bhopal,92,57,47,95,46,68,62,72,85,532,Excellent
+562,662,ADM0562,Sahil,Sharma,Male,2008-12-13,9,B,Mr Sharma,Mrs Sharma,9305534310,sahil561@school.edu,Delhi,75,77,77,64,100,67,69,60,94,608,Very Good
+563,663,ADM0563,Pooja,Gupta,Female,2008-05-16,11,D,Mr Gupta,Mrs Gupta,9367210421,pooja562@school.edu,Indore,98,82,72,55,70,91,68,81,97,616,Satisfactory
+564,664,ADM0564,Nikhil,Pandey,Male,2008-02-20,9,D,Mr Pandey,Mrs Pandey,9729513002,nikhil563@school.edu,Agra,81,85,53,76,59,90,86,67,51,567,Satisfactory
+565,665,ADM0565,Rahul,Patel,Male,2008-09-27,10,D,Mr Patel,Mrs Patel,9233681851,rahul564@school.edu,Indore,77,74,98,66,52,94,64,93,95,636,Excellent
+566,666,ADM0566,Sahil,Verma,Male,2009-10-12,9,A,Mr Verma,Mrs Verma,9484375286,sahil565@school.edu,Delhi,84,77,79,83,96,80,99,71,51,636,Satisfactory
+567,667,ADM0567,Rahul,Kumar,Male,2008-08-15,9,D,Mr Kumar,Mrs Kumar,9182355214,rahul566@school.edu,Indore,81,94,96,50,98,98,70,92,75,673,Excellent
+568,668,ADM0568,Arjun,Gupta,Male,2009-09-30,11,D,Mr Gupta,Mrs Gupta,9132504117,arjun567@school.edu,Bhopal,81,54,89,69,82,59,96,78,73,600,Excellent
+569,669,ADM0569,Aryan,Sharma,Male,2009-06-25,12,A,Mr Sharma,Mrs Sharma,9704798152,aryan568@school.edu,Agra,94,52,92,97,85,84,75,59,67,611,Good
+570,670,ADM0570,Meera,Gupta,Female,2008-01-31,9,A,Mr Gupta,Mrs Gupta,9631482021,meera569@school.edu,Lucknow,94,100,77,50,75,82,66,93,71,614,Very Good
+571,671,ADM0571,Vikas,Singh,Male,2009-10-19,10,D,Mr Singh,Mrs Singh,9698010695,vikas570@school.edu,Jaipur,77,89,67,52,88,79,88,86,80,629,Excellent
+572,672,ADM0572,Rahul,Singh,Male,2008-08-09,9,D,Mr Singh,Mrs Singh,9246688093,rahul571@school.edu,Indore,96,51,86,77,54,64,74,91,78,575,Satisfactory
+573,673,ADM0573,Priya,Joshi,Female,2008-05-18,12,C,Mr Joshi,Mrs Joshi,9098706366,priya572@school.edu,Delhi,75,72,90,84,68,96,68,90,51,619,Very Good
+574,674,ADM0574,Nikhil,Das,Male,2008-05-21,12,A,Mr Das,Mrs Das,9579156100,nikhil573@school.edu,Jaipur,98,100,47,86,91,80,89,86,49,628,Good
+575,675,ADM0575,Aman,Singh,Male,2008-11-23,11,B,Mr Singh,Mrs Singh,9726288701,aman574@school.edu,Kanpur,100,89,57,78,82,98,68,98,89,659,Satisfactory
+576,676,ADM0576,Priya,Gupta,Female,2009-11-26,11,A,Mr Gupta,Mrs Gupta,9358262596,priya575@school.edu,Delhi,91,87,74,68,45,79,83,71,53,560,Very Good
+577,677,ADM0577,Rohan,Patel,Male,2008-11-19,11,D,Mr Patel,Mrs Patel,9754666390,rohan576@school.edu,Lucknow,94,68,46,86,48,89,78,82,63,560,Excellent
+578,678,ADM0578,Rohan,Gupta,Male,2008-06-18,10,D,Mr Gupta,Mrs Gupta,9327258456,rohan577@school.edu,Delhi,85,99,78,92,63,82,74,46,57,591,Very Good
+579,679,ADM0579,Rahul,Singh,Male,2009-01-14,10,C,Mr Singh,Mrs Singh,9325343161,rahul578@school.edu,Noida,75,47,81,50,50,95,58,56,51,488,Satisfactory
+580,680,ADM0580,Ananya,Das,Female,2009-01-16,9,C,Mr Das,Mrs Das,9288848344,ananya579@school.edu,Jaipur,98,93,60,46,99,77,48,91,50,564,Excellent
+581,681,ADM0581,Sahil,Sharma,Male,2009-04-29,10,D,Mr Sharma,Mrs Sharma,9343239590,sahil580@school.edu,Jaipur,80,96,90,71,89,47,83,83,49,608,Very Good
+582,682,ADM0582,Isha,Singh,Female,2008-04-27,9,B,Mr Singh,Mrs Singh,9099196176,isha581@school.edu,Jaipur,92,100,74,80,45,57,72,64,52,544,Excellent
+583,683,ADM0583,Kiran,Gupta,Female,2008-07-22,11,B,Mr Gupta,Mrs Gupta,9714672649,kiran582@school.edu,Noida,86,87,90,94,66,74,52,71,86,620,Good
+584,684,ADM0584,Rahul,Pandey,Male,2008-10-03,12,A,Mr Pandey,Mrs Pandey,9077268431,rahul583@school.edu,Noida,87,79,58,96,96,89,47,84,65,614,Very Good
+585,685,ADM0585,Vikas,Verma,Male,2008-04-21,12,D,Mr Verma,Mrs Verma,9675393920,vikas584@school.edu,Agra,97,98,93,96,98,61,73,59,47,625,Excellent
+586,686,ADM0586,Ananya,Pandey,Female,2008-11-21,9,B,Mr Pandey,Mrs Pandey,9934383453,ananya585@school.edu,Agra,98,98,54,71,49,46,46,70,56,490,Very Good
+587,687,ADM0587,Aman,Joshi,Male,2008-09-19,10,A,Mr Joshi,Mrs Joshi,9345049081,aman586@school.edu,Kanpur,84,100,92,85,51,85,83,83,90,669,Good
+588,688,ADM0588,Ananya,Pandey,Female,2008-01-29,11,B,Mr Pandey,Mrs Pandey,9925592673,ananya587@school.edu,Noida,93,98,47,67,61,64,70,97,67,571,Satisfactory
+589,689,ADM0589,Pooja,Singh,Female,2009-08-31,12,D,Mr Singh,Mrs Singh,9351340410,pooja588@school.edu,Bhopal,99,73,59,68,82,98,56,48,68,552,Satisfactory
+590,690,ADM0590,Vikas,Kumar,Male,2008-10-16,12,B,Mr Kumar,Mrs Kumar,9398046004,vikas589@school.edu,Lucknow,96,93,58,83,54,96,58,60,92,594,Satisfactory
+591,691,ADM0591,Vikas,Yadav,Male,2008-04-29,12,B,Mr Yadav,Mrs Yadav,9140396770,vikas590@school.edu,Jaipur,84,66,74,64,80,92,66,63,75,580,Excellent
+592,692,ADM0592,Sahil,Gupta,Male,2009-03-26,12,B,Mr Gupta,Mrs Gupta,9943120307,sahil591@school.edu,Jaipur,85,88,65,49,51,96,57,68,50,524,Very Good
+593,693,ADM0593,Pooja,Kumar,Female,2008-11-14,10,B,Mr Kumar,Mrs Kumar,9380627182,pooja592@school.edu,Bhopal,82,65,47,89,98,57,58,89,67,570,Good
+594,694,ADM0594,Ananya,Kumar,Female,2008-11-05,9,B,Mr Kumar,Mrs Kumar,9157843207,ananya593@school.edu,Bhopal,95,54,87,90,89,63,77,81,58,599,Good
+595,695,ADM0595,Pooja,Joshi,Female,2008-05-28,9,A,Mr Joshi,Mrs Joshi,9962103604,pooja594@school.edu,Agra,82,83,86,57,74,88,91,87,76,642,Very Good
+596,696,ADM0596,Meera,Das,Female,2009-02-10,10,C,Mr Das,Mrs Das,9868881503,meera595@school.edu,Agra,75,69,66,70,49,64,85,94,71,568,Satisfactory
+597,697,ADM0597,Ananya,Joshi,Female,2009-03-15,12,D,Mr Joshi,Mrs Joshi,9661484733,ananya596@school.edu,Agra,84,92,56,92,57,48,79,77,49,550,Satisfactory
+598,698,ADM0598,Meera,Das,Female,2008-06-29,11,A,Mr Das,Mrs Das,9911636822,meera597@school.edu,Kanpur,86,54,84,85,58,52,49,77,95,554,Good
+599,699,ADM0599,Priya,Kumar,Female,2009-12-11,10,C,Mr Kumar,Mrs Kumar,9383311946,priya598@school.edu,Lucknow,100,49,95,48,66,55,88,51,93,545,Good
+600,700,ADM0600,Kiran,Sharma,Female,2008-02-24,10,D,Mr Sharma,Mrs Sharma,9510932958,kiran599@school.edu,Jaipur,91,91,46,85,91,73,73,86,100,645,Very Good
+601,701,ADM0601,Rahul,Verma,Male,2008-05-30,11,B,Mr Verma,Mrs Verma,9197707663,rahul600@school.edu,Jaipur,91,65,77,89,77,47,65,95,55,570,Excellent
+602,702,ADM0602,Vikas,Pandey,Male,2008-10-12,12,D,Mr Pandey,Mrs Pandey,9628805900,vikas601@school.edu,Delhi,75,51,76,60,66,59,63,86,55,516,Excellent
+603,703,ADM0603,Rahul,Sharma,Male,2008-06-06,12,B,Mr Sharma,Mrs Sharma,9175384526,rahul602@school.edu,Bhopal,91,62,50,84,80,81,46,83,94,580,Satisfactory
+604,704,ADM0604,Vikas,Das,Male,2009-04-01,11,A,Mr Das,Mrs Das,9628588629,vikas603@school.edu,Bhopal,79,47,69,63,78,91,71,91,79,589,Very Good
+605,705,ADM0605,Priya,Verma,Female,2008-11-06,10,C,Mr Verma,Mrs Verma,9800342485,priya604@school.edu,Agra,83,67,63,52,71,80,71,99,58,561,Good
+606,706,ADM0606,Isha,Kumar,Female,2009-09-08,9,C,Mr Kumar,Mrs Kumar,9411065573,isha605@school.edu,Lucknow,93,73,52,62,78,86,77,84,96,608,Good
+607,707,ADM0607,Isha,Gupta,Female,2008-02-16,11,B,Mr Gupta,Mrs Gupta,9607588618,isha606@school.edu,Indore,75,59,82,96,89,93,93,83,95,690,Very Good
+608,708,ADM0608,Nikhil,Singh,Male,2008-02-03,11,A,Mr Singh,Mrs Singh,9015676135,nikhil607@school.edu,Agra,93,74,51,49,68,83,61,66,46,498,Excellent
+609,709,ADM0609,Isha,Pandey,Female,2008-01-14,10,C,Mr Pandey,Mrs Pandey,9953382589,isha608@school.edu,Bhopal,77,47,90,86,50,88,98,55,82,596,Good
+610,710,ADM0610,Meera,Joshi,Female,2008-12-20,12,D,Mr Joshi,Mrs Joshi,9928947210,meera609@school.edu,Jaipur,80,57,88,64,65,62,59,71,50,516,Excellent
+611,711,ADM0611,Pooja,Sharma,Female,2008-11-27,10,C,Mr Sharma,Mrs Sharma,9433677116,pooja610@school.edu,Noida,97,65,70,95,85,53,53,89,81,591,Satisfactory
+612,712,ADM0612,Pooja,Yadav,Female,2009-12-12,11,B,Mr Yadav,Mrs Yadav,9573999787,pooja611@school.edu,Noida,93,83,79,76,49,73,49,55,78,542,Satisfactory
+613,713,ADM0613,Vikas,Kumar,Male,2009-03-12,12,D,Mr Kumar,Mrs Kumar,9281426172,vikas612@school.edu,Lucknow,77,52,52,94,62,90,53,64,85,552,Excellent
+614,714,ADM0614,Sahil,Kumar,Male,2009-07-05,10,B,Mr Kumar,Mrs Kumar,9984302623,sahil613@school.edu,Agra,79,49,81,63,58,73,52,81,54,511,Satisfactory
+615,715,ADM0615,Aman,Kumar,Male,2009-12-28,11,B,Mr Kumar,Mrs Kumar,9750822566,aman614@school.edu,Kanpur,96,79,48,48,58,65,62,46,94,500,Excellent
+616,716,ADM0616,Sneha,Yadav,Female,2008-02-12,10,B,Mr Yadav,Mrs Yadav,9711621982,sneha615@school.edu,Jaipur,89,75,90,94,51,75,79,52,73,589,Very Good
+617,717,ADM0617,Isha,Sharma,Female,2008-11-09,11,C,Mr Sharma,Mrs Sharma,9313906036,isha616@school.edu,Bhopal,87,92,45,95,62,58,96,99,51,598,Good
+618,718,ADM0618,Neha,Das,Female,2008-03-11,12,B,Mr Das,Mrs Das,9359058559,neha617@school.edu,Jaipur,94,78,68,63,75,94,74,79,86,617,Very Good
+619,719,ADM0619,Vikas,Yadav,Male,2008-08-27,12,D,Mr Yadav,Mrs Yadav,9797965327,vikas618@school.edu,Kanpur,98,78,84,80,69,77,72,84,97,641,Excellent
+620,720,ADM0620,Nikhil,Singh,Male,2008-09-24,9,B,Mr Singh,Mrs Singh,9859328739,nikhil619@school.edu,Noida,75,87,93,95,75,74,94,77,53,648,Very Good
+621,721,ADM0621,Pooja,Gupta,Female,2008-07-01,11,A,Mr Gupta,Mrs Gupta,9746842912,pooja620@school.edu,Noida,91,73,60,92,84,64,53,57,56,539,Satisfactory
+622,722,ADM0622,Isha,Verma,Female,2009-01-04,11,D,Mr Verma,Mrs Verma,9380918341,isha621@school.edu,Delhi,82,80,71,85,60,87,99,46,51,579,Satisfactory
+623,723,ADM0623,Sneha,Das,Female,2009-06-12,10,D,Mr Das,Mrs Das,9679936292,sneha622@school.edu,Bhopal,83,88,47,66,89,46,86,45,78,545,Very Good
+624,724,ADM0624,Priya,Joshi,Female,2009-04-30,11,B,Mr Joshi,Mrs Joshi,9589040872,priya623@school.edu,Lucknow,97,59,89,66,74,88,62,87,65,590,Satisfactory
+625,725,ADM0625,Sneha,Singh,Female,2008-12-11,9,B,Mr Singh,Mrs Singh,9512562686,sneha624@school.edu,Agra,96,66,72,97,68,86,81,96,60,626,Excellent
+626,726,ADM0626,Ananya,Joshi,Female,2008-09-11,10,C,Mr Joshi,Mrs Joshi,9282748232,ananya625@school.edu,Bhopal,82,64,79,75,95,88,57,86,50,594,Good
+627,727,ADM0627,Rohan,Singh,Male,2009-01-09,10,B,Mr Singh,Mrs Singh,9236804180,rohan626@school.edu,Agra,76,65,88,83,69,76,70,80,91,622,Good
+628,728,ADM0628,Aman,Singh,Male,2009-05-13,9,A,Mr Singh,Mrs Singh,9887558550,aman627@school.edu,Lucknow,97,45,97,58,68,70,69,87,97,591,Satisfactory
+629,729,ADM0629,Sneha,Gupta,Female,2008-11-28,12,B,Mr Gupta,Mrs Gupta,9646344255,sneha628@school.edu,Lucknow,96,53,95,59,75,92,54,49,71,548,Satisfactory
+630,730,ADM0630,Pooja,Gupta,Female,2008-01-08,9,C,Mr Gupta,Mrs Gupta,9854676945,pooja629@school.edu,Indore,81,95,71,97,88,54,79,48,97,629,Very Good
+631,731,ADM0631,Rohan,Sharma,Male,2008-04-09,12,B,Mr Sharma,Mrs Sharma,9702381009,rohan630@school.edu,Agra,97,49,83,73,92,81,58,88,95,619,Very Good
+632,732,ADM0632,Rohan,Gupta,Male,2008-01-23,9,A,Mr Gupta,Mrs Gupta,9348891987,rohan631@school.edu,Kanpur,81,71,46,80,90,54,71,84,66,562,Excellent
+633,733,ADM0633,Sahil,Joshi,Male,2008-02-15,11,B,Mr Joshi,Mrs Joshi,9823617475,sahil632@school.edu,Agra,79,48,53,95,56,84,73,68,78,555,Satisfactory
+634,734,ADM0634,Rahul,Verma,Male,2008-12-05,12,C,Mr Verma,Mrs Verma,9557213991,rahul633@school.edu,Agra,95,85,99,84,60,85,50,66,68,597,Good
+635,735,ADM0635,Rahul,Yadav,Male,2009-08-16,12,D,Mr Yadav,Mrs Yadav,9064914541,rahul634@school.edu,Noida,79,58,75,48,48,66,99,53,71,518,Satisfactory
+636,736,ADM0636,Kiran,Singh,Female,2009-07-29,10,C,Mr Singh,Mrs Singh,9631737357,kiran635@school.edu,Delhi,87,82,75,52,98,53,78,86,77,601,Very Good
+637,737,ADM0637,Kiran,Gupta,Female,2008-06-17,10,C,Mr Gupta,Mrs Gupta,9989860666,kiran636@school.edu,Bhopal,88,68,72,98,50,94,64,62,97,605,Good
+638,738,ADM0638,Meera,Sharma,Female,2008-07-30,10,B,Mr Sharma,Mrs Sharma,9403921021,meera637@school.edu,Agra,97,53,92,52,80,66,67,48,88,546,Excellent
+639,739,ADM0639,Arjun,Kumar,Male,2008-06-16,11,B,Mr Kumar,Mrs Kumar,9843239612,arjun638@school.edu,Bhopal,83,92,65,92,75,69,76,76,78,623,Satisfactory
+640,740,ADM0640,Rahul,Joshi,Male,2008-03-15,12,C,Mr Joshi,Mrs Joshi,9414248649,rahul639@school.edu,Lucknow,83,81,90,45,63,64,87,60,86,576,Satisfactory
+641,741,ADM0641,Pooja,Sharma,Female,2008-01-24,9,A,Mr Sharma,Mrs Sharma,9895403039,pooja640@school.edu,Noida,96,79,91,67,65,55,55,96,50,558,Very Good
+642,742,ADM0642,Aman,Das,Male,2009-11-03,9,A,Mr Das,Mrs Das,9197553518,aman641@school.edu,Jaipur,86,92,57,58,71,83,97,95,92,645,Satisfactory
+643,743,ADM0643,Aryan,Singh,Male,2009-04-21,11,A,Mr Singh,Mrs Singh,9295511666,aryan642@school.edu,Indore,89,83,53,56,71,69,47,61,99,539,Excellent
+644,744,ADM0644,Ananya,Kumar,Female,2009-08-06,10,A,Mr Kumar,Mrs Kumar,9581160381,ananya643@school.edu,Agra,80,50,46,96,64,60,98,70,54,538,Good
+645,745,ADM0645,Vikas,Verma,Male,2008-10-31,11,B,Mr Verma,Mrs Verma,9640211287,vikas644@school.edu,Bhopal,80,52,59,70,96,86,54,69,60,546,Satisfactory
+646,746,ADM0646,Meera,Singh,Female,2008-12-30,9,D,Mr Singh,Mrs Singh,9411179526,meera645@school.edu,Indore,82,97,51,51,90,67,47,51,61,515,Excellent
+647,747,ADM0647,Aryan,Pandey,Male,2008-04-10,10,D,Mr Pandey,Mrs Pandey,9916461830,aryan646@school.edu,Indore,76,45,52,76,56,82,81,57,96,545,Excellent
+648,748,ADM0648,Nikhil,Patel,Male,2009-03-19,9,C,Mr Patel,Mrs Patel,9183197729,nikhil647@school.edu,Jaipur,79,72,60,91,65,87,96,86,53,610,Excellent
+649,749,ADM0649,Isha,Yadav,Female,2008-03-19,11,B,Mr Yadav,Mrs Yadav,9655781702,isha648@school.edu,Lucknow,83,48,55,76,81,52,60,65,56,493,Satisfactory
+650,750,ADM0650,Kiran,Patel,Female,2008-11-06,11,B,Mr Patel,Mrs Patel,9357613052,kiran649@school.edu,Jaipur,80,61,81,100,51,96,60,48,55,552,Excellent
+651,751,ADM0651,Isha,Verma,Female,2008-07-19,9,A,Mr Verma,Mrs Verma,9942206233,isha650@school.edu,Bhopal,92,53,86,52,79,58,93,49,70,540,Very Good
+652,752,ADM0652,Kiran,Joshi,Female,2008-05-23,9,D,Mr Joshi,Mrs Joshi,9423752331,kiran651@school.edu,Noida,95,53,58,59,54,76,99,90,53,542,Satisfactory
+653,753,ADM0653,Aryan,Pandey,Male,2008-05-13,10,A,Mr Pandey,Mrs Pandey,9766928044,aryan652@school.edu,Lucknow,91,85,68,73,63,88,99,83,53,612,Good
+654,754,ADM0654,Rahul,Joshi,Male,2009-04-07,12,D,Mr Joshi,Mrs Joshi,9207746369,rahul653@school.edu,Jaipur,96,77,59,75,92,95,74,75,100,647,Excellent
+655,755,ADM0655,Kiran,Verma,Female,2008-05-14,12,C,Mr Verma,Mrs Verma,9164479310,kiran654@school.edu,Lucknow,100,91,64,49,99,48,68,82,89,590,Satisfactory
+656,756,ADM0656,Kiran,Joshi,Female,2008-09-29,10,C,Mr Joshi,Mrs Joshi,9719143316,kiran655@school.edu,Jaipur,81,85,85,73,79,98,52,68,48,588,Good
+657,757,ADM0657,Ananya,Das,Female,2009-03-28,10,A,Mr Das,Mrs Das,9244051058,ananya656@school.edu,Kanpur,89,75,69,89,81,78,46,58,53,549,Very Good
+658,758,ADM0658,Rohan,Sharma,Male,2009-10-09,10,C,Mr Sharma,Mrs Sharma,9400564636,rohan657@school.edu,Agra,98,86,81,77,90,97,98,51,85,665,Excellent
+659,759,ADM0659,Sneha,Gupta,Female,2009-04-28,11,B,Mr Gupta,Mrs Gupta,9321339872,sneha658@school.edu,Lucknow,94,68,52,100,89,46,85,98,87,625,Good
+660,760,ADM0660,Rahul,Das,Male,2009-11-02,12,B,Mr Das,Mrs Das,9334552647,rahul659@school.edu,Kanpur,98,60,96,89,78,57,92,64,49,585,Very Good
+661,761,ADM0661,Aryan,Verma,Male,2008-07-16,12,D,Mr Verma,Mrs Verma,9086621330,aryan660@school.edu,Bhopal,100,93,52,90,66,45,53,68,89,556,Very Good
+662,762,ADM0662,Sneha,Joshi,Female,2008-07-20,12,C,Mr Joshi,Mrs Joshi,9939445841,sneha661@school.edu,Delhi,83,56,50,68,64,78,69,52,78,515,Excellent
+663,763,ADM0663,Kiran,Kumar,Female,2008-03-02,12,A,Mr Kumar,Mrs Kumar,9131419980,kiran662@school.edu,Indore,83,69,73,84,80,66,48,75,94,589,Excellent
+664,764,ADM0664,Aman,Pandey,Male,2009-06-20,12,A,Mr Pandey,Mrs Pandey,9980377081,aman663@school.edu,Delhi,79,70,77,76,72,68,61,100,87,611,Very Good
+665,765,ADM0665,Neha,Patel,Female,2008-07-24,11,D,Mr Patel,Mrs Patel,9393018000,neha664@school.edu,Noida,80,63,95,83,52,69,46,76,47,531,Good
+666,766,ADM0666,Isha,Singh,Female,2008-03-25,9,B,Mr Singh,Mrs Singh,9318613364,isha665@school.edu,Kanpur,84,73,67,80,81,98,84,67,96,646,Satisfactory
+667,767,ADM0667,Rahul,Yadav,Male,2009-04-25,11,C,Mr Yadav,Mrs Yadav,9367028904,rahul666@school.edu,Agra,76,60,93,80,96,57,98,76,46,606,Satisfactory
+668,768,ADM0668,Priya,Singh,Female,2009-04-28,11,D,Mr Singh,Mrs Singh,9862116676,priya667@school.edu,Noida,96,86,66,46,87,49,71,52,70,527,Excellent
+669,769,ADM0669,Pooja,Yadav,Female,2009-09-05,9,A,Mr Yadav,Mrs Yadav,9519878246,pooja668@school.edu,Indore,98,64,54,53,91,84,71,94,87,598,Satisfactory
+670,770,ADM0670,Rohan,Yadav,Male,2008-10-30,10,D,Mr Yadav,Mrs Yadav,9290395395,rohan669@school.edu,Lucknow,76,61,89,75,96,59,99,86,46,611,Excellent
+671,771,ADM0671,Ananya,Gupta,Female,2009-06-27,10,C,Mr Gupta,Mrs Gupta,9247684408,ananya670@school.edu,Lucknow,96,74,88,45,93,81,87,88,94,650,Satisfactory
+672,772,ADM0672,Arjun,Joshi,Male,2008-05-11,10,B,Mr Joshi,Mrs Joshi,9652551120,arjun671@school.edu,Agra,88,68,92,86,51,45,66,56,45,509,Satisfactory
+673,773,ADM0673,Aman,Yadav,Male,2008-09-17,10,B,Mr Yadav,Mrs Yadav,9253929537,aman672@school.edu,Noida,91,60,55,95,78,88,55,82,87,600,Satisfactory
+674,774,ADM0674,Isha,Pandey,Female,2009-01-21,11,C,Mr Pandey,Mrs Pandey,9136718897,isha673@school.edu,Indore,80,89,74,66,54,70,95,50,100,598,Satisfactory
+675,775,ADM0675,Priya,Das,Female,2009-03-09,10,A,Mr Das,Mrs Das,9714509062,priya674@school.edu,Indore,96,60,70,58,79,77,93,76,55,568,Satisfactory
+676,776,ADM0676,Priya,Sharma,Female,2008-06-07,10,A,Mr Sharma,Mrs Sharma,9452092990,priya675@school.edu,Delhi,86,83,61,65,79,75,70,64,71,568,Satisfactory
+677,777,ADM0677,Kiran,Sharma,Female,2009-02-13,12,A,Mr Sharma,Mrs Sharma,9479984180,kiran676@school.edu,Delhi,78,85,52,53,71,90,82,70,59,562,Good
+678,778,ADM0678,Arjun,Singh,Male,2008-10-12,11,C,Mr Singh,Mrs Singh,9685412851,arjun677@school.edu,Noida,99,96,53,53,46,76,50,56,70,500,Satisfactory
+679,779,ADM0679,Ananya,Verma,Female,2008-03-30,10,B,Mr Verma,Mrs Verma,9458470851,ananya678@school.edu,Jaipur,85,74,56,82,76,80,93,50,92,603,Very Good
+680,780,ADM0680,Sahil,Kumar,Male,2009-03-21,11,B,Mr Kumar,Mrs Kumar,9386789286,sahil679@school.edu,Kanpur,95,52,77,75,86,72,81,69,83,595,Excellent
+681,781,ADM0681,Isha,Sharma,Female,2009-11-11,10,C,Mr Sharma,Mrs Sharma,9170784201,isha680@school.edu,Noida,97,47,96,91,63,81,85,72,97,632,Very Good
+682,782,ADM0682,Priya,Joshi,Female,2009-07-06,11,D,Mr Joshi,Mrs Joshi,9173741443,priya681@school.edu,Jaipur,89,51,52,96,98,98,79,67,67,608,Good
+683,783,ADM0683,Isha,Gupta,Female,2009-07-12,9,D,Mr Gupta,Mrs Gupta,9940964416,isha682@school.edu,Kanpur,79,84,75,66,85,53,77,100,86,626,Excellent
+684,784,ADM0684,Priya,Kumar,Female,2009-07-11,11,D,Mr Kumar,Mrs Kumar,9210454192,priya683@school.edu,Jaipur,88,87,56,59,66,57,95,47,57,524,Good
+685,785,ADM0685,Aman,Patel,Male,2009-04-03,9,B,Mr Patel,Mrs Patel,9363986846,aman684@school.edu,Delhi,89,46,63,49,87,69,80,86,81,561,Very Good
+686,786,ADM0686,Meera,Yadav,Female,2008-11-06,11,C,Mr Yadav,Mrs Yadav,9575233506,meera685@school.edu,Noida,95,72,90,45,45,61,49,45,99,506,Good
+687,787,ADM0687,Isha,Kumar,Female,2008-08-08,9,C,Mr Kumar,Mrs Kumar,9663252946,isha686@school.edu,Kanpur,94,69,55,62,77,96,86,53,51,549,Very Good
+688,788,ADM0688,Priya,Joshi,Female,2008-06-02,9,D,Mr Joshi,Mrs Joshi,9303394441,priya687@school.edu,Lucknow,98,55,56,75,92,71,85,83,69,586,Excellent
+689,789,ADM0689,Isha,Joshi,Female,2009-04-30,10,A,Mr Joshi,Mrs Joshi,9095757745,isha688@school.edu,Delhi,89,94,73,75,53,48,75,46,70,534,Excellent
+690,790,ADM0690,Arjun,Kumar,Male,2009-03-22,9,A,Mr Kumar,Mrs Kumar,9600150346,arjun689@school.edu,Noida,95,48,67,100,45,74,55,60,82,531,Excellent
+691,791,ADM0691,Sahil,Kumar,Male,2008-10-05,10,A,Mr Kumar,Mrs Kumar,9284667343,sahil690@school.edu,Lucknow,96,58,79,75,49,80,46,100,76,563,Good
+692,792,ADM0692,Priya,Sharma,Female,2008-03-05,10,C,Mr Sharma,Mrs Sharma,9418940899,priya691@school.edu,Kanpur,87,58,58,88,80,60,73,96,95,608,Satisfactory
+693,793,ADM0693,Neha,Singh,Female,2009-04-09,10,D,Mr Singh,Mrs Singh,9903777494,neha692@school.edu,Lucknow,98,86,47,88,77,55,47,95,76,571,Very Good
+694,794,ADM0694,Isha,Joshi,Female,2009-06-17,12,C,Mr Joshi,Mrs Joshi,9990150191,isha693@school.edu,Bhopal,88,52,93,50,90,76,96,59,64,580,Very Good
+695,795,ADM0695,Pooja,Pandey,Female,2008-07-29,11,B,Mr Pandey,Mrs Pandey,9926730105,pooja694@school.edu,Agra,89,85,75,75,59,72,75,53,64,558,Very Good
+696,796,ADM0696,Nikhil,Patel,Male,2009-03-31,12,B,Mr Patel,Mrs Patel,9782411020,nikhil695@school.edu,Lucknow,97,78,92,81,46,79,87,50,58,571,Satisfactory
+697,797,ADM0697,Arjun,Gupta,Male,2009-06-16,12,C,Mr Gupta,Mrs Gupta,9427728786,arjun696@school.edu,Lucknow,93,51,71,89,48,97,54,54,98,562,Very Good
+698,798,ADM0698,Sneha,Pandey,Female,2009-07-21,11,D,Mr Pandey,Mrs Pandey,9677313887,sneha697@school.edu,Delhi,92,67,62,90,94,68,85,85,96,647,Good
+699,799,ADM0699,Pooja,Gupta,Female,2009-02-22,11,B,Mr Gupta,Mrs Gupta,9122475523,pooja698@school.edu,Delhi,84,59,49,82,94,74,91,86,75,610,Satisfactory
+700,800,ADM0700,Pooja,Pandey,Female,2008-08-01,10,C,Mr Pandey,Mrs Pandey,9556754176,pooja699@school.edu,Indore,78,98,67,75,71,91,68,91,46,607,Excellent
+701,801,ADM0701,Priya,Das,Female,2008-12-14,9,A,Mr Das,Mrs Das,9130559188,priya700@school.edu,Bhopal,88,78,59,47,89,71,100,88,72,604,Satisfactory
+702,802,ADM0702,Pooja,Verma,Female,2008-02-13,9,A,Mr Verma,Mrs Verma,9085095357,pooja701@school.edu,Delhi,95,71,69,56,56,90,89,64,49,544,Very Good
+703,803,ADM0703,Nikhil,Gupta,Male,2009-08-02,9,A,Mr Gupta,Mrs Gupta,9995792301,nikhil702@school.edu,Delhi,76,73,86,89,97,47,86,62,90,630,Good
+704,804,ADM0704,Aryan,Singh,Male,2008-04-01,12,A,Mr Singh,Mrs Singh,9410103936,aryan703@school.edu,Kanpur,87,69,84,80,99,62,77,51,66,588,Satisfactory
+705,805,ADM0705,Sneha,Joshi,Female,2008-02-04,11,C,Mr Joshi,Mrs Joshi,9330886088,sneha704@school.edu,Delhi,94,99,99,96,84,81,79,77,80,695,Excellent
+706,806,ADM0706,Isha,Gupta,Female,2009-02-05,9,A,Mr Gupta,Mrs Gupta,9136744747,isha705@school.edu,Agra,76,81,83,55,97,53,74,86,87,616,Good
+707,807,ADM0707,Meera,Gupta,Female,2009-05-15,12,A,Mr Gupta,Mrs Gupta,9999489670,meera706@school.edu,Lucknow,93,84,69,56,45,52,57,66,99,528,Very Good
+708,808,ADM0708,Aryan,Verma,Male,2008-04-27,11,A,Mr Verma,Mrs Verma,9289569378,aryan707@school.edu,Jaipur,80,57,69,94,51,95,88,87,82,623,Very Good
+709,809,ADM0709,Meera,Sharma,Female,2008-07-23,9,A,Mr Sharma,Mrs Sharma,9916121528,meera708@school.edu,Indore,95,88,100,77,72,77,98,95,52,659,Good
+710,810,ADM0710,Rahul,Singh,Male,2008-09-24,12,C,Mr Singh,Mrs Singh,9212246312,rahul709@school.edu,Noida,95,76,81,78,80,69,98,58,70,610,Satisfactory
+711,811,ADM0711,Pooja,Verma,Female,2008-10-21,11,A,Mr Verma,Mrs Verma,9076466505,pooja710@school.edu,Noida,85,85,47,52,57,97,52,54,59,503,Very Good
+712,812,ADM0712,Sahil,Kumar,Male,2008-08-12,12,B,Mr Kumar,Mrs Kumar,9858117653,sahil711@school.edu,Bhopal,89,65,93,65,84,64,57,66,98,592,Good
+713,813,ADM0713,Ananya,Yadav,Female,2009-09-05,10,A,Mr Yadav,Mrs Yadav,9307394390,ananya712@school.edu,Noida,75,60,90,75,45,75,63,59,67,534,Good
+714,814,ADM0714,Nikhil,Gupta,Male,2009-11-19,10,B,Mr Gupta,Mrs Gupta,9443426648,nikhil713@school.edu,Lucknow,91,47,46,99,69,45,57,47,82,492,Very Good
+715,815,ADM0715,Ananya,Gupta,Female,2009-01-26,11,B,Mr Gupta,Mrs Gupta,9827221224,ananya714@school.edu,Bhopal,99,77,93,96,58,98,81,83,65,651,Excellent
+716,816,ADM0716,Rahul,Singh,Male,2009-10-19,10,C,Mr Singh,Mrs Singh,9039919034,rahul715@school.edu,Jaipur,82,94,81,82,84,50,75,76,66,608,Excellent
+717,817,ADM0717,Kiran,Gupta,Female,2008-06-02,12,D,Mr Gupta,Mrs Gupta,9756996274,kiran716@school.edu,Bhopal,88,74,86,57,49,68,94,79,97,604,Good
+718,818,ADM0718,Nikhil,Kumar,Male,2009-09-13,9,A,Mr Kumar,Mrs Kumar,9557028601,nikhil717@school.edu,Indore,84,81,60,64,55,94,95,96,48,593,Excellent
+719,819,ADM0719,Aryan,Gupta,Male,2009-12-18,10,C,Mr Gupta,Mrs Gupta,9156761623,aryan718@school.edu,Bhopal,75,98,65,94,72,81,56,58,50,574,Good
+720,820,ADM0720,Pooja,Joshi,Female,2008-05-25,9,B,Mr Joshi,Mrs Joshi,9852931117,pooja719@school.edu,Delhi,99,80,99,67,82,91,63,88,96,666,Excellent
+721,821,ADM0721,Aryan,Gupta,Male,2008-09-03,11,A,Mr Gupta,Mrs Gupta,9589993030,aryan720@school.edu,Jaipur,95,78,99,55,67,91,51,52,93,586,Excellent
+722,822,ADM0722,Isha,Patel,Female,2008-03-08,9,C,Mr Patel,Mrs Patel,9515879242,isha721@school.edu,Bhopal,95,73,81,96,67,76,56,50,83,582,Very Good
+723,823,ADM0723,Rahul,Patel,Male,2009-01-29,12,A,Mr Patel,Mrs Patel,9447233378,rahul722@school.edu,Indore,92,77,90,61,76,77,49,86,57,573,Good
+724,824,ADM0724,Vikas,Verma,Male,2009-09-15,10,A,Mr Verma,Mrs Verma,9062108976,vikas723@school.edu,Lucknow,84,87,87,62,57,67,97,79,96,632,Good
+725,825,ADM0725,Aman,Sharma,Male,2009-01-02,12,D,Mr Sharma,Mrs Sharma,9153857982,aman724@school.edu,Indore,96,48,52,81,94,67,53,74,93,562,Satisfactory
+726,826,ADM0726,Aman,Joshi,Male,2008-09-03,11,C,Mr Joshi,Mrs Joshi,9934657772,aman725@school.edu,Jaipur,90,49,74,52,91,97,58,92,57,570,Satisfactory
+727,827,ADM0727,Sneha,Patel,Female,2008-09-17,10,D,Mr Patel,Mrs Patel,9109968803,sneha726@school.edu,Bhopal,98,82,55,50,90,95,55,61,63,551,Good
+728,828,ADM0728,Priya,Das,Female,2009-04-04,9,D,Mr Das,Mrs Das,9222704704,priya727@school.edu,Agra,76,56,81,88,71,65,78,83,74,596,Very Good
+729,829,ADM0729,Neha,Joshi,Female,2009-01-24,12,B,Mr Joshi,Mrs Joshi,9191645062,neha728@school.edu,Lucknow,96,61,85,70,46,68,64,70,52,516,Good
+730,830,ADM0730,Ananya,Patel,Female,2009-06-30,11,C,Mr Patel,Mrs Patel,9008898435,ananya729@school.edu,Bhopal,91,91,63,77,99,47,72,48,69,566,Good
+731,831,ADM0731,Vikas,Sharma,Male,2009-06-18,11,B,Mr Sharma,Mrs Sharma,9548689113,vikas730@school.edu,Indore,90,72,95,97,91,82,90,74,98,699,Satisfactory
+732,832,ADM0732,Meera,Yadav,Female,2009-01-11,9,D,Mr Yadav,Mrs Yadav,9490766090,meera731@school.edu,Kanpur,77,52,99,65,58,60,47,70,53,504,Very Good
+733,833,ADM0733,Isha,Pandey,Female,2009-02-01,11,B,Mr Pandey,Mrs Pandey,9553781952,isha732@school.edu,Lucknow,99,87,69,71,97,83,72,90,67,636,Very Good
+734,834,ADM0734,Aman,Verma,Male,2008-05-16,9,A,Mr Verma,Mrs Verma,9995495973,aman733@school.edu,Agra,97,87,50,60,80,78,61,52,56,524,Excellent
+735,835,ADM0735,Pooja,Singh,Female,2008-06-04,10,D,Mr Singh,Mrs Singh,9095179900,pooja734@school.edu,Noida,83,59,79,50,52,58,56,75,47,476,Excellent
+736,836,ADM0736,Ananya,Gupta,Female,2009-05-24,10,D,Mr Gupta,Mrs Gupta,9881729546,ananya735@school.edu,Bhopal,94,80,94,62,49,80,69,60,97,591,Good
+737,837,ADM0737,Arjun,Gupta,Male,2008-05-31,11,B,Mr Gupta,Mrs Gupta,9288236283,arjun736@school.edu,Kanpur,93,76,84,54,85,54,59,89,63,564,Very Good
+738,838,ADM0738,Aman,Yadav,Male,2008-03-10,9,B,Mr Yadav,Mrs Yadav,9198909187,aman737@school.edu,Noida,84,48,78,76,87,53,76,67,69,554,Good
+739,839,ADM0739,Vikas,Pandey,Male,2009-03-10,10,B,Mr Pandey,Mrs Pandey,9734832932,vikas738@school.edu,Noida,87,71,97,81,53,65,75,72,90,604,Very Good
+740,840,ADM0740,Ananya,Joshi,Female,2009-11-23,9,B,Mr Joshi,Mrs Joshi,9204489312,ananya739@school.edu,Noida,90,59,77,66,60,74,73,91,69,569,Satisfactory
+741,841,ADM0741,Priya,Pandey,Female,2009-09-18,9,D,Mr Pandey,Mrs Pandey,9757269518,priya740@school.edu,Delhi,99,90,74,83,86,83,49,84,51,600,Satisfactory
+742,842,ADM0742,Sahil,Sharma,Male,2009-11-16,10,A,Mr Sharma,Mrs Sharma,9651919708,sahil741@school.edu,Agra,96,55,65,84,50,63,63,95,98,573,Very Good
+743,843,ADM0743,Neha,Gupta,Female,2009-04-01,11,D,Mr Gupta,Mrs Gupta,9325895070,neha742@school.edu,Agra,77,80,93,92,89,96,83,60,56,649,Very Good
+744,844,ADM0744,Neha,Gupta,Female,2009-01-31,10,A,Mr Gupta,Mrs Gupta,9151683802,neha743@school.edu,Kanpur,75,96,89,92,87,87,65,55,60,631,Very Good
+745,845,ADM0745,Isha,Das,Female,2009-08-31,11,D,Mr Das,Mrs Das,9140212378,isha744@school.edu,Noida,92,99,70,100,60,87,63,91,93,663,Satisfactory
+746,846,ADM0746,Vikas,Pandey,Male,2009-04-15,10,A,Mr Pandey,Mrs Pandey,9329928823,vikas745@school.edu,Agra,87,97,76,78,64,58,90,56,78,597,Satisfactory
+747,847,ADM0747,Vikas,Verma,Male,2008-07-23,10,B,Mr Verma,Mrs Verma,9195080494,vikas746@school.edu,Agra,96,60,84,47,77,98,69,85,99,619,Satisfactory
+748,848,ADM0748,Pooja,Joshi,Female,2008-10-03,12,D,Mr Joshi,Mrs Joshi,9367889273,pooja747@school.edu,Noida,91,85,68,72,89,70,78,59,83,604,Excellent
+749,849,ADM0749,Sneha,Singh,Female,2008-07-11,10,C,Mr Singh,Mrs Singh,9213463991,sneha748@school.edu,Delhi,91,98,70,59,87,45,55,100,97,611,Excellent
+750,850,ADM0750,Sneha,Kumar,Female,2009-06-24,9,B,Mr Kumar,Mrs Kumar,9523067209,sneha749@school.edu,Bhopal,89,75,55,74,49,58,52,57,55,475,Very Good
+751,851,ADM0751,Neha,Singh,Female,2009-03-29,12,A,Mr Singh,Mrs Singh,9780509480,neha750@school.edu,Noida,83,89,91,53,47,47,74,67,80,548,Good
+752,852,ADM0752,Kiran,Joshi,Female,2009-05-12,10,B,Mr Joshi,Mrs Joshi,9245181772,kiran751@school.edu,Bhopal,94,99,63,53,70,81,53,86,51,556,Good
+753,853,ADM0753,Rohan,Patel,Male,2008-01-07,12,D,Mr Patel,Mrs Patel,9521867615,rohan752@school.edu,Indore,76,64,76,96,100,69,64,96,87,652,Very Good
+754,854,ADM0754,Nikhil,Das,Male,2008-11-03,10,B,Mr Das,Mrs Das,9047514193,nikhil753@school.edu,Kanpur,94,93,85,58,95,98,69,99,52,649,Excellent
+755,855,ADM0755,Aryan,Patel,Male,2008-09-07,11,B,Mr Patel,Mrs Patel,9376590818,aryan754@school.edu,Noida,97,71,85,83,67,94,55,82,54,591,Satisfactory
+756,856,ADM0756,Sahil,Gupta,Male,2008-08-23,9,A,Mr Gupta,Mrs Gupta,9178821376,sahil755@school.edu,Indore,93,99,86,53,73,89,72,78,93,643,Very Good
+757,857,ADM0757,Rohan,Gupta,Male,2009-03-25,11,A,Mr Gupta,Mrs Gupta,9324257410,rohan756@school.edu,Indore,90,65,88,47,67,97,56,61,65,546,Good
+758,858,ADM0758,Nikhil,Kumar,Male,2008-03-11,9,D,Mr Kumar,Mrs Kumar,9281028966,nikhil757@school.edu,Indore,81,83,74,45,62,85,70,97,66,582,Very Good
+759,859,ADM0759,Meera,Verma,Female,2009-11-24,10,B,Mr Verma,Mrs Verma,9857009391,meera758@school.edu,Agra,100,95,87,93,52,70,70,72,93,632,Satisfactory
+760,860,ADM0760,Meera,Gupta,Female,2009-09-21,11,B,Mr Gupta,Mrs Gupta,9432817478,meera759@school.edu,Jaipur,82,77,55,84,95,70,85,88,70,624,Very Good
+761,861,ADM0761,Rahul,Das,Male,2008-07-09,10,B,Mr Das,Mrs Das,9536324901,rahul760@school.edu,Delhi,78,86,79,82,86,61,68,58,98,618,Very Good
+762,862,ADM0762,Nikhil,Yadav,Male,2008-01-24,12,D,Mr Yadav,Mrs Yadav,9892923261,nikhil761@school.edu,Delhi,97,99,70,96,52,91,56,54,90,608,Excellent
+763,863,ADM0763,Kiran,Kumar,Female,2008-04-30,9,D,Mr Kumar,Mrs Kumar,9527277885,kiran762@school.edu,Noida,77,59,71,93,71,69,79,77,96,615,Excellent
+764,864,ADM0764,Sahil,Verma,Male,2008-07-10,11,D,Mr Verma,Mrs Verma,9203442089,sahil763@school.edu,Kanpur,100,93,90,87,79,99,97,84,56,685,Very Good
+765,865,ADM0765,Kiran,Yadav,Female,2009-09-23,12,D,Mr Yadav,Mrs Yadav,9427049481,kiran764@school.edu,Jaipur,85,99,54,49,97,95,53,55,77,579,Good
+766,866,ADM0766,Aryan,Verma,Male,2008-02-18,12,D,Mr Verma,Mrs Verma,9739877685,aryan765@school.edu,Indore,85,98,51,100,55,62,76,84,80,606,Excellent
+767,867,ADM0767,Arjun,Verma,Male,2008-03-22,9,D,Mr Verma,Mrs Verma,9518353612,arjun766@school.edu,Lucknow,77,74,97,58,94,46,71,48,82,570,Good
+768,868,ADM0768,Aryan,Singh,Male,2009-04-17,9,A,Mr Singh,Mrs Singh,9780737706,aryan767@school.edu,Delhi,80,71,67,51,63,55,64,51,50,472,Very Good
+769,869,ADM0769,Pooja,Joshi,Female,2009-06-13,9,A,Mr Joshi,Mrs Joshi,9427896856,pooja768@school.edu,Jaipur,96,79,54,79,60,49,95,83,94,593,Very Good
+770,870,ADM0770,Sneha,Yadav,Female,2008-08-31,9,B,Mr Yadav,Mrs Yadav,9369903736,sneha769@school.edu,Agra,80,57,70,78,66,63,96,92,83,605,Satisfactory
+771,871,ADM0771,Pooja,Kumar,Female,2008-12-25,12,A,Mr Kumar,Mrs Kumar,9639632839,pooja770@school.edu,Delhi,82,87,89,53,55,74,50,50,70,528,Satisfactory
+772,872,ADM0772,Arjun,Das,Male,2008-01-19,9,A,Mr Das,Mrs Das,9378712531,arjun771@school.edu,Lucknow,98,78,69,96,81,81,83,78,72,638,Excellent
+773,873,ADM0773,Rohan,Patel,Male,2008-08-23,12,D,Mr Patel,Mrs Patel,9009991642,rohan772@school.edu,Agra,83,81,80,72,50,69,59,51,93,555,Very Good
+774,874,ADM0774,Nikhil,Kumar,Male,2008-10-02,12,D,Mr Kumar,Mrs Kumar,9117756812,nikhil773@school.edu,Noida,75,77,46,70,83,59,80,90,76,581,Good
+775,875,ADM0775,Isha,Sharma,Female,2008-11-03,9,A,Mr Sharma,Mrs Sharma,9130785133,isha774@school.edu,Agra,100,79,73,78,50,66,79,91,58,574,Good
+776,876,ADM0776,Aman,Gupta,Male,2009-07-17,12,B,Mr Gupta,Mrs Gupta,9682110169,aman775@school.edu,Jaipur,77,80,83,47,92,99,90,58,96,645,Good
+777,877,ADM0777,Sahil,Verma,Male,2009-03-17,12,B,Mr Verma,Mrs Verma,9364164365,sahil776@school.edu,Lucknow,91,72,80,96,64,99,55,94,91,651,Good
+778,878,ADM0778,Sahil,Joshi,Male,2008-07-11,10,D,Mr Joshi,Mrs Joshi,9509315458,sahil777@school.edu,Agra,93,88,71,77,68,75,88,60,83,610,Very Good
+779,879,ADM0779,Aman,Kumar,Male,2008-06-19,12,D,Mr Kumar,Mrs Kumar,9801964242,aman778@school.edu,Agra,87,58,75,55,61,68,82,64,48,511,Excellent
+780,880,ADM0780,Ananya,Patel,Female,2008-04-28,12,B,Mr Patel,Mrs Patel,9769854256,ananya779@school.edu,Kanpur,87,65,88,54,70,85,67,71,99,599,Good
+781,881,ADM0781,Ananya,Pandey,Female,2008-05-10,11,D,Mr Pandey,Mrs Pandey,9245635274,ananya780@school.edu,Delhi,78,99,54,53,67,64,68,70,92,567,Satisfactory
+782,882,ADM0782,Neha,Yadav,Female,2008-03-13,9,C,Mr Yadav,Mrs Yadav,9609408687,neha781@school.edu,Delhi,75,47,88,60,61,52,88,99,65,560,Excellent
+783,883,ADM0783,Rohan,Sharma,Male,2008-08-25,9,C,Mr Sharma,Mrs Sharma,9536264645,rohan782@school.edu,Noida,98,51,86,75,95,53,54,45,99,558,Good
+784,884,ADM0784,Isha,Patel,Female,2009-11-27,10,D,Mr Patel,Mrs Patel,9845335474,isha783@school.edu,Bhopal,97,98,93,82,57,86,68,97,60,641,Satisfactory
+785,885,ADM0785,Priya,Singh,Female,2009-01-05,11,C,Mr Singh,Mrs Singh,9167287779,priya784@school.edu,Indore,83,61,64,70,55,53,81,49,76,509,Excellent
+786,886,ADM0786,Vikas,Kumar,Male,2008-05-26,12,B,Mr Kumar,Mrs Kumar,9042240568,vikas785@school.edu,Jaipur,79,78,58,93,93,60,87,59,60,588,Satisfactory
+787,887,ADM0787,Neha,Das,Female,2008-03-13,9,C,Mr Das,Mrs Das,9189379134,neha786@school.edu,Indore,81,92,68,61,45,98,54,94,54,566,Very Good
+788,888,ADM0788,Ananya,Das,Female,2008-12-26,11,B,Mr Das,Mrs Das,9586655368,ananya787@school.edu,Indore,94,46,55,50,87,52,80,90,52,512,Satisfactory
+789,889,ADM0789,Nikhil,Kumar,Male,2008-02-17,11,B,Mr Kumar,Mrs Kumar,9516658618,nikhil788@school.edu,Bhopal,89,57,77,87,91,54,61,74,96,597,Very Good
+790,890,ADM0790,Aman,Verma,Male,2008-09-14,12,A,Mr Verma,Mrs Verma,9373349864,aman789@school.edu,Indore,86,53,55,87,76,69,90,88,62,580,Good
+791,891,ADM0791,Priya,Gupta,Female,2009-05-05,10,C,Mr Gupta,Mrs Gupta,9970578825,priya790@school.edu,Lucknow,88,59,45,83,47,100,74,89,46,543,Good
+792,892,ADM0792,Priya,Singh,Female,2009-11-12,9,C,Mr Singh,Mrs Singh,9391374110,priya791@school.edu,Kanpur,92,83,83,62,53,83,72,85,96,617,Very Good
+793,893,ADM0793,Arjun,Patel,Male,2009-10-10,10,D,Mr Patel,Mrs Patel,9500915852,arjun792@school.edu,Kanpur,78,87,77,76,87,77,72,77,71,624,Very Good
+794,894,ADM0794,Isha,Pandey,Female,2009-09-21,9,B,Mr Pandey,Mrs Pandey,9895708996,isha793@school.edu,Agra,80,99,91,47,83,77,79,77,86,639,Satisfactory
+795,895,ADM0795,Rahul,Gupta,Male,2008-07-09,10,B,Mr Gupta,Mrs Gupta,9374253828,rahul794@school.edu,Delhi,87,100,48,98,81,73,66,79,88,633,Excellent
+796,896,ADM0796,Sneha,Das,Female,2008-04-15,9,D,Mr Das,Mrs Das,9211068987,sneha795@school.edu,Noida,76,78,63,69,51,61,74,46,93,535,Satisfactory
+797,897,ADM0797,Nikhil,Verma,Male,2009-04-16,9,D,Mr Verma,Mrs Verma,9399530321,nikhil796@school.edu,Kanpur,75,74,89,96,93,77,69,66,86,650,Good
+798,898,ADM0798,Rohan,Verma,Male,2009-01-25,9,A,Mr Verma,Mrs Verma,9656986881,rohan797@school.edu,Jaipur,88,72,57,67,87,89,56,64,73,565,Excellent
+799,899,ADM0799,Rohan,Gupta,Male,2009-02-07,11,B,Mr Gupta,Mrs Gupta,9880864586,rohan798@school.edu,Noida,75,76,56,75,55,45,45,49,83,484,Good
+800,900,ADM0800,Aryan,Sharma,Male,2009-12-13,11,C,Mr Sharma,Mrs Sharma,9111712814,aryan799@school.edu,Bhopal,79,59,88,49,83,97,58,48,77,559,Very Good
